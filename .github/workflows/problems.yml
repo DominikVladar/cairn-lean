@@ -1,0 +1,25 @@
+name: Problems
+
+# Compiles every problem statement. Slow (the Formal Conjectures modules are built from source), so once a month.
+on:
+  schedule:
+    - cron: "20 2 3 * *"
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake update && lake exe cache get
+          bad=0
+          for f in Cairn/Problems/*.lean; do
+            m="Cairn.Problems.$(basename "$f" .lean)"
+            lake build -q "$m" || { echo "::error::$m"; bad=$((bad + 1)); }
+          done
+          echo "$bad modules failed"; [ "$bad" = 0 ]

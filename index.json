@@ -1,0 +1,4027 @@
+{
+ "problems": [
+  {
+   "ref": "P-abc",
+   "module": "Cairn.Problems.Abc",
+   "name": "Cairn.Problems.abc"
+  },
+  {
+   "ref": "P-agoh-giuga",
+   "module": "Cairn.Problems.AgohGiuga",
+   "name": "Cairn.Problems.agoh_giuga"
+  },
+  {
+   "ref": "P-agrawal",
+   "module": "Cairn.Problems.Agrawal",
+   "name": "Cairn.Problems.agrawal"
+  },
+  {
+   "ref": "P-almost-perfect-numbers",
+   "module": "Cairn.Problems.AlmostPerfectNumbers",
+   "name": "Cairn.Problems.almost_perfect_numbers"
+  },
+  {
+   "ref": "P-andrews-curtis",
+   "module": "Cairn.Problems.AndrewsCurtis",
+   "name": "Cairn.Problems.andrews_curtis"
+  },
+  {
+   "ref": "P-andrica",
+   "module": "Cairn.Problems.Andrica",
+   "name": "Cairn.Problems.andrica"
+  },
+  {
+   "ref": "P-arxiv-0912-2382-curling-number-conjecture",
+   "module": "Cairn.Problems.Arxiv09122382CurlingNumberConjecture",
+   "name": "Cairn.Problems.arxiv_0912_2382_curling_number_conjecture"
+  },
+  {
+   "ref": "P-arxiv-1102-4662-atiyah-sutcliffe",
+   "module": "Cairn.Problems.Arxiv11024662AtiyahSutcliffe",
+   "name": "Cairn.Problems.arxiv_1102_4662_atiyah_sutcliffe"
+  },
+  {
+   "ref": "P-arxiv-1207-5099-subprime-fibonacci",
+   "module": "Cairn.Problems.Arxiv12075099SubprimeFibonacci",
+   "name": "Cairn.Problems.arxiv_1207_5099_subprime_fibonacci"
+  },
+  {
+   "ref": "P-arxiv-1601-03081-unique-crystal-components",
+   "module": "Cairn.Problems.Arxiv160103081UniqueCrystalComponents",
+   "name": "Cairn.Problems.arxiv_1601_03081_unique_crystal_components"
+  },
+  {
+   "ref": "P-arxiv-1609-08688-s-increasingr-tuples",
+   "module": "Cairn.Problems.Arxiv160908688SIncreasingrTuples",
+   "name": "Cairn.Problems.arxiv_1609_08688_s_increasingr_tuples"
+  },
+  {
+   "ref": "P-arxiv-2104-00502-barker-sequence",
+   "module": "Cairn.Problems.Arxiv210400502BarkerSequence",
+   "name": "Cairn.Problems.arxiv_2104_00502_barker_sequence"
+  },
+  {
+   "ref": "P-arxiv-2107-12475-collatz-like",
+   "module": "Cairn.Problems.Arxiv210712475CollatzLike",
+   "name": "Cairn.Problems.arxiv_2107_12475_collatz_like"
+  },
+  {
+   "ref": "P-arxiv-2208-14736-zariski-cancellation",
+   "module": "Cairn.Problems.Arxiv220814736ZariskiCancellation",
+   "name": "Cairn.Problems.arxiv_2208_14736_zariski_cancellation"
+  },
+  {
+   "ref": "P-arxiv-2303-01089-furstenberg-times-p-times-q",
+   "module": "Cairn.Problems.Arxiv230301089FurstenbergTimesPTimesQ",
+   "name": "Cairn.Problems.arxiv_2303_01089_furstenberg_times_p_times_q"
+  },
+  {
+   "ref": "P-arxiv-2402-13202-circulant-hadamard",
+   "module": "Cairn.Problems.Arxiv240213202CirculantHadamard",
+   "name": "Cairn.Problems.arxiv_2402_13202_circulant_hadamard"
+  },
+  {
+   "ref": "P-arxiv-2406-10319-stable-matching-hyperbola",
+   "module": "Cairn.Problems.Arxiv240610319StableMatchingHyperbola",
+   "name": "Cairn.Problems.arxiv_2406_10319_stable_matching_hyperbola"
+  },
+  {
+   "ref": "P-arxiv-2504-17644-margulis",
+   "module": "Cairn.Problems.Arxiv250417644Margulis",
+   "name": "Cairn.Problems.arxiv_2504_17644_margulis"
+  },
+  {
+   "ref": "P-arxiv-2507-17780-2",
+   "module": "Cairn.Problems.Arxiv2507177802",
+   "name": "Cairn.Problems.arxiv_2507_17780_2"
+  },
+  {
+   "ref": "P-arxiv-2507-17780-3",
+   "module": "Cairn.Problems.Arxiv2507177803",
+   "name": "Cairn.Problems.arxiv_2507_17780_3"
+  },
+  {
+   "ref": "P-arxiv-2605-02731-dean-cycles",
+   "module": "Cairn.Problems.Arxiv260502731DeanCycles",
+   "name": "Cairn.Problems.arxiv_2605_02731_dean_cycles"
+  },
+  {
+   "ref": "P-arxiv-2606-03696-bondy-longest-cycles",
+   "module": "Cairn.Problems.Arxiv260603696BondyLongestCycles",
+   "name": "Cairn.Problems.arxiv_2606_03696_bondy_longest_cycles"
+  },
+  {
+   "ref": "P-arxiv-2607-05739-tan-arctan-sum",
+   "module": "Cairn.Problems.Arxiv260705739TanArctanSum",
+   "name": "Cairn.Problems.arxiv_2607_05739_tan_arctan_sum"
+  },
+  {
+   "ref": "P-arxiv-2607-06396-alon-tarsi",
+   "module": "Cairn.Problems.Arxiv260706396AlonTarsi",
+   "name": "Cairn.Problems.arxiv_2607_06396_alon_tarsi"
+  },
+  {
+   "ref": "P-arxiv-2607-08366-min-modulus",
+   "module": "Cairn.Problems.Arxiv260708366MinModulus",
+   "name": "Cairn.Problems.arxiv_2607_08366_min_modulus"
+  },
+  {
+   "ref": "P-arxiv-2607-08630-balister-gyori-schelp",
+   "module": "Cairn.Problems.Arxiv260708630BalisterGyoriSchelp",
+   "name": "Cairn.Problems.arxiv_2607_08630_balister_gyori_schelp"
+  },
+  {
+   "ref": "P-arxiv-math-0110202-banach-mazur-rotation",
+   "module": "Cairn.Problems.ArxivMath0110202BanachMazurRotation",
+   "name": "Cairn.Problems.arxiv_math_0110202_banach_mazur_rotation"
+  },
+  {
+   "ref": "P-bateman-horn-conjecture",
+   "module": "Cairn.Problems.BatemanHornConjecture",
+   "name": "Cairn.Problems.bateman_horn_conjecture"
+  },
+  {
+   "ref": "P-beal-conjecture",
+   "module": "Cairn.Problems.BealConjecture",
+   "name": "Cairn.Problems.beal_conjecture"
+  },
+  {
+   "ref": "P-beck-fiala-conjecture",
+   "module": "Cairn.Problems.BeckFialaConjecture",
+   "name": "Cairn.Problems.beck_fiala_conjecture"
+  },
+  {
+   "ref": "P-berge-fulkerson-conjecture",
+   "module": "Cairn.Problems.BergeFulkersonConjecture",
+   "name": "Cairn.Problems.berge_fulkerson_conjecture"
+  },
+  {
+   "ref": "P-bing-borsuk",
+   "module": "Cairn.Problems.BingBorsuk",
+   "name": "Cairn.Problems.bing_borsuk"
+  },
+  {
+   "ref": "P-book-bugeaud-distribution-modulo-one-problem10-61",
+   "module": "Cairn.Problems.BookBugeaudDistributionModuloOneProblem1061",
+   "name": "Cairn.Problems.book_bugeaud_distribution_modulo_one_problem10_61"
+  },
+  {
+   "ref": "P-book-bugeaud-distribution-modulo-one-problem10-7",
+   "module": "Cairn.Problems.BookBugeaudDistributionModuloOneProblem107",
+   "name": "Cairn.Problems.book_bugeaud_distribution_modulo_one_problem10_7"
+  },
+  {
+   "ref": "P-book-bugeaud-distribution-modulo-one-problem10-8",
+   "module": "Cairn.Problems.BookBugeaudDistributionModuloOneProblem108",
+   "name": "Cairn.Problems.book_bugeaud_distribution_modulo_one_problem10_8"
+  },
+  {
+   "ref": "P-book-bugeaud-distribution-modulo-one-problem10-9",
+   "module": "Cairn.Problems.BookBugeaudDistributionModuloOneProblem109",
+   "name": "Cairn.Problems.book_bugeaud_distribution_modulo_one_problem10_9"
+  },
+  {
+   "ref": "P-borsuk-conjecture",
+   "module": "Cairn.Problems.BorsukConjecture",
+   "name": "Cairn.Problems.borsuk_conjecture"
+  },
+  {
+   "ref": "P-brennanconjecture",
+   "module": "Cairn.Problems.Brennanconjecture",
+   "name": "Cairn.Problems.brennanconjecture"
+  },
+  {
+   "ref": "P-brocard-conjecture",
+   "module": "Cairn.Problems.BrocardConjecture",
+   "name": "Cairn.Problems.brocard_conjecture"
+  },
+  {
+   "ref": "P-bunyakovsky",
+   "module": "Cairn.Problems.Bunyakovsky",
+   "name": "Cairn.Problems.bunyakovsky"
+  },
+  {
+   "ref": "P-busy-beaver",
+   "module": "Cairn.Problems.BusyBeaver",
+   "name": "Cairn.Problems.busy_beaver"
+  },
+  {
+   "ref": "P-carmichael-totient",
+   "module": "Cairn.Problems.CarmichaelTotient",
+   "name": "Cairn.Problems.carmichael_totient"
+  },
+  {
+   "ref": "P-cerny-conjecture",
+   "module": "Cairn.Problems.CernyConjecture",
+   "name": "Cairn.Problems.cerny_conjecture"
+  },
+  {
+   "ref": "P-class-number-problem",
+   "module": "Cairn.Problems.ClassNumberProblem",
+   "name": "Cairn.Problems.class_number_problem"
+  },
+  {
+   "ref": "P-collatz-conjecture",
+   "module": "Cairn.Problems.CollatzConjecture",
+   "name": "Cairn.Problems.collatz_conjecture"
+  },
+  {
+   "ref": "P-conway99-graph",
+   "module": "Cairn.Problems.Conway99Graph",
+   "name": "Cairn.Problems.conway99_graph"
+  },
+  {
+   "ref": "P-determinantal-conjecture",
+   "module": "Cairn.Problems.DeterminantalConjecture",
+   "name": "Cairn.Problems.determinantal_conjecture"
+  },
+  {
+   "ref": "P-dirichlet-divisor-problem",
+   "module": "Cairn.Problems.DirichletDivisorProblem",
+   "name": "Cairn.Problems.dirichlet_divisor_problem"
+  },
+  {
+   "ref": "P-elliott-halberstam-conjecture",
+   "module": "Cairn.Problems.ElliottHalberstamConjecture",
+   "name": "Cairn.Problems.elliott_halberstam_conjecture"
+  },
+  {
+   "ref": "P-emirp",
+   "module": "Cairn.Problems.Emirp",
+   "name": "Cairn.Problems.emirp"
+  },
+  {
+   "ref": "P-equational-theories-677-255",
+   "module": "Cairn.Problems.EquationalTheories677255",
+   "name": "Cairn.Problems.equational_theories_677_255"
+  },
+  {
+   "ref": "P-erdos-10",
+   "module": "Cairn.Problems.Erdos10",
+   "name": "Cairn.Problems.erdos_10"
+  },
+  {
+   "ref": "P-erdos-100",
+   "module": "Cairn.Problems.Erdos100",
+   "name": "Cairn.Problems.erdos_100"
+  },
+  {
+   "ref": "P-erdos-1002",
+   "module": "Cairn.Problems.Erdos1002",
+   "name": "Cairn.Problems.erdos_1002"
+  },
+  {
+   "ref": "P-erdos-1003",
+   "module": "Cairn.Problems.Erdos1003",
+   "name": "Cairn.Problems.erdos_1003"
+  },
+  {
+   "ref": "P-erdos-1004",
+   "module": "Cairn.Problems.Erdos1004",
+   "name": "Cairn.Problems.erdos_1004"
+  },
+  {
+   "ref": "P-erdos-101",
+   "module": "Cairn.Problems.Erdos101",
+   "name": "Cairn.Problems.erdos_101"
+  },
+  {
+   "ref": "P-erdos-102",
+   "module": "Cairn.Problems.Erdos102",
+   "name": "Cairn.Problems.erdos_102"
+  },
+  {
+   "ref": "P-erdos-1020",
+   "module": "Cairn.Problems.Erdos1020",
+   "name": "Cairn.Problems.erdos_1020"
+  },
+  {
+   "ref": "P-erdos-1029",
+   "module": "Cairn.Problems.Erdos1029",
+   "name": "Cairn.Problems.erdos_1029"
+  },
+  {
+   "ref": "P-erdos-103",
+   "module": "Cairn.Problems.Erdos103",
+   "name": "Cairn.Problems.erdos_103"
+  },
+  {
+   "ref": "P-erdos-1030",
+   "module": "Cairn.Problems.Erdos1030",
+   "name": "Cairn.Problems.erdos_1030"
+  },
+  {
+   "ref": "P-erdos-1032",
+   "module": "Cairn.Problems.Erdos1032",
+   "name": "Cairn.Problems.erdos_1032"
+  },
+  {
+   "ref": "P-erdos-1035",
+   "module": "Cairn.Problems.Erdos1035",
+   "name": "Cairn.Problems.erdos_1035"
+  },
+  {
+   "ref": "P-erdos-1038",
+   "module": "Cairn.Problems.Erdos1038",
+   "name": "Cairn.Problems.erdos_1038"
+  },
+  {
+   "ref": "P-erdos-104",
+   "module": "Cairn.Problems.Erdos104",
+   "name": "Cairn.Problems.erdos_104"
+  },
+  {
+   "ref": "P-erdos-1049",
+   "module": "Cairn.Problems.Erdos1049",
+   "name": "Cairn.Problems.erdos_1049"
+  },
+  {
+   "ref": "P-erdos-1052",
+   "module": "Cairn.Problems.Erdos1052",
+   "name": "Cairn.Problems.erdos_1052"
+  },
+  {
+   "ref": "P-erdos-1053",
+   "module": "Cairn.Problems.Erdos1053",
+   "name": "Cairn.Problems.erdos_1053"
+  },
+  {
+   "ref": "P-erdos-1055",
+   "module": "Cairn.Problems.Erdos1055",
+   "name": "Cairn.Problems.erdos_1055"
+  },
+  {
+   "ref": "P-erdos-1056",
+   "module": "Cairn.Problems.Erdos1056",
+   "name": "Cairn.Problems.erdos_1056"
+  },
+  {
+   "ref": "P-erdos-1057",
+   "module": "Cairn.Problems.Erdos1057",
+   "name": "Cairn.Problems.erdos_1057"
+  },
+  {
+   "ref": "P-erdos-1059",
+   "module": "Cairn.Problems.Erdos1059",
+   "name": "Cairn.Problems.erdos_1059"
+  },
+  {
+   "ref": "P-erdos-1061",
+   "module": "Cairn.Problems.Erdos1061",
+   "name": "Cairn.Problems.erdos_1061"
+  },
+  {
+   "ref": "P-erdos-1062",
+   "module": "Cairn.Problems.Erdos1062",
+   "name": "Cairn.Problems.erdos_1062"
+  },
+  {
+   "ref": "P-erdos-1063",
+   "module": "Cairn.Problems.Erdos1063",
+   "name": "Cairn.Problems.erdos_1063"
+  },
+  {
+   "ref": "P-erdos-1066",
+   "module": "Cairn.Problems.Erdos1066",
+   "name": "Cairn.Problems.erdos_1066"
+  },
+  {
+   "ref": "P-erdos-1068",
+   "module": "Cairn.Problems.Erdos1068",
+   "name": "Cairn.Problems.erdos_1068"
+  },
+  {
+   "ref": "P-erdos-1070",
+   "module": "Cairn.Problems.Erdos1070",
+   "name": "Cairn.Problems.erdos_1070"
+  },
+  {
+   "ref": "P-erdos-1073",
+   "module": "Cairn.Problems.Erdos1073",
+   "name": "Cairn.Problems.erdos_1073"
+  },
+  {
+   "ref": "P-erdos-1075",
+   "module": "Cairn.Problems.Erdos1075",
+   "name": "Cairn.Problems.erdos_1075"
+  },
+  {
+   "ref": "P-erdos-108",
+   "module": "Cairn.Problems.Erdos108",
+   "name": "Cairn.Problems.erdos_108"
+  },
+  {
+   "ref": "P-erdos-1082",
+   "module": "Cairn.Problems.Erdos1082",
+   "name": "Cairn.Problems.erdos_1082"
+  },
+  {
+   "ref": "P-erdos-1083",
+   "module": "Cairn.Problems.Erdos1083",
+   "name": "Cairn.Problems.erdos_1083"
+  },
+  {
+   "ref": "P-erdos-1086",
+   "module": "Cairn.Problems.Erdos1086",
+   "name": "Cairn.Problems.erdos_1086"
+  },
+  {
+   "ref": "P-erdos-1087",
+   "module": "Cairn.Problems.Erdos1087",
+   "name": "Cairn.Problems.erdos_1087"
+  },
+  {
+   "ref": "P-erdos-1088",
+   "module": "Cairn.Problems.Erdos1088",
+   "name": "Cairn.Problems.erdos_1088"
+  },
+  {
+   "ref": "P-erdos-1094",
+   "module": "Cairn.Problems.Erdos1094",
+   "name": "Cairn.Problems.erdos_1094"
+  },
+  {
+   "ref": "P-erdos-11",
+   "module": "Cairn.Problems.Erdos11",
+   "name": "Cairn.Problems.erdos_11"
+  },
+  {
+   "ref": "P-erdos-1100",
+   "module": "Cairn.Problems.Erdos1100",
+   "name": "Cairn.Problems.erdos_1100"
+  },
+  {
+   "ref": "P-erdos-1106",
+   "module": "Cairn.Problems.Erdos1106",
+   "name": "Cairn.Problems.erdos_1106"
+  },
+  {
+   "ref": "P-erdos-1107",
+   "module": "Cairn.Problems.Erdos1107",
+   "name": "Cairn.Problems.erdos_1107"
+  },
+  {
+   "ref": "P-erdos-1109",
+   "module": "Cairn.Problems.Erdos1109",
+   "name": "Cairn.Problems.erdos_1109"
+  },
+  {
+   "ref": "P-erdos-111",
+   "module": "Cairn.Problems.Erdos111",
+   "name": "Cairn.Problems.erdos_111"
+  },
+  {
+   "ref": "P-erdos-1110",
+   "module": "Cairn.Problems.Erdos1110",
+   "name": "Cairn.Problems.erdos_1110"
+  },
+  {
+   "ref": "P-erdos-1111",
+   "module": "Cairn.Problems.Erdos1111",
+   "name": "Cairn.Problems.erdos_1111"
+  },
+  {
+   "ref": "P-erdos-1113",
+   "module": "Cairn.Problems.Erdos1113",
+   "name": "Cairn.Problems.erdos_1113"
+  },
+  {
+   "ref": "P-erdos-1122",
+   "module": "Cairn.Problems.Erdos1122",
+   "name": "Cairn.Problems.erdos_1122"
+  },
+  {
+   "ref": "P-erdos-1133",
+   "module": "Cairn.Problems.Erdos1133",
+   "name": "Cairn.Problems.erdos_1133"
+  },
+  {
+   "ref": "P-erdos-1135",
+   "module": "Cairn.Problems.Erdos1135",
+   "name": "Cairn.Problems.erdos_1135"
+  },
+  {
+   "ref": "P-erdos-1137",
+   "module": "Cairn.Problems.Erdos1137",
+   "name": "Cairn.Problems.erdos_1137"
+  },
+  {
+   "ref": "P-erdos-1139",
+   "module": "Cairn.Problems.Erdos1139",
+   "name": "Cairn.Problems.erdos_1139"
+  },
+  {
+   "ref": "P-erdos-114",
+   "module": "Cairn.Problems.Erdos114",
+   "name": "Cairn.Problems.erdos_114"
+  },
+  {
+   "ref": "P-erdos-1142",
+   "module": "Cairn.Problems.Erdos1142",
+   "name": "Cairn.Problems.erdos_1142"
+  },
+  {
+   "ref": "P-erdos-1145",
+   "module": "Cairn.Problems.Erdos1145",
+   "name": "Cairn.Problems.erdos_1145"
+  },
+  {
+   "ref": "P-erdos-1146",
+   "module": "Cairn.Problems.Erdos1146",
+   "name": "Cairn.Problems.erdos_1146"
+  },
+  {
+   "ref": "P-erdos-1150",
+   "module": "Cairn.Problems.Erdos1150",
+   "name": "Cairn.Problems.erdos_1150"
+  },
+  {
+   "ref": "P-erdos-1152",
+   "module": "Cairn.Problems.Erdos1152",
+   "name": "Cairn.Problems.erdos_1152"
+  },
+  {
+   "ref": "P-erdos-1157",
+   "module": "Cairn.Problems.Erdos1157",
+   "name": "Cairn.Problems.erdos_1157"
+  },
+  {
+   "ref": "P-erdos-1158",
+   "module": "Cairn.Problems.Erdos1158",
+   "name": "Cairn.Problems.erdos_1158"
+  },
+  {
+   "ref": "P-erdos-1159",
+   "module": "Cairn.Problems.Erdos1159",
+   "name": "Cairn.Problems.erdos_1159"
+  },
+  {
+   "ref": "P-erdos-1160",
+   "module": "Cairn.Problems.Erdos1160",
+   "name": "Cairn.Problems.erdos_1160"
+  },
+  {
+   "ref": "P-erdos-1162",
+   "module": "Cairn.Problems.Erdos1162",
+   "name": "Cairn.Problems.erdos_1162"
+  },
+  {
+   "ref": "P-erdos-1168",
+   "module": "Cairn.Problems.Erdos1168",
+   "name": "Cairn.Problems.erdos_1168"
+  },
+  {
+   "ref": "P-erdos-1171",
+   "module": "Cairn.Problems.Erdos1171",
+   "name": "Cairn.Problems.erdos_1171"
+  },
+  {
+   "ref": "P-erdos-1173",
+   "module": "Cairn.Problems.Erdos1173",
+   "name": "Cairn.Problems.erdos_1173"
+  },
+  {
+   "ref": "P-erdos-1175",
+   "module": "Cairn.Problems.Erdos1175",
+   "name": "Cairn.Problems.erdos_1175"
+  },
+  {
+   "ref": "P-erdos-1176",
+   "module": "Cairn.Problems.Erdos1176",
+   "name": "Cairn.Problems.erdos_1176"
+  },
+  {
+   "ref": "P-erdos-1178",
+   "module": "Cairn.Problems.Erdos1178",
+   "name": "Cairn.Problems.erdos_1178"
+  },
+  {
+   "ref": "P-erdos-1182",
+   "module": "Cairn.Problems.Erdos1182",
+   "name": "Cairn.Problems.erdos_1182"
+  },
+  {
+   "ref": "P-erdos-1186",
+   "module": "Cairn.Problems.Erdos1186",
+   "name": "Cairn.Problems.erdos_1186"
+  },
+  {
+   "ref": "P-erdos-1192",
+   "module": "Cairn.Problems.Erdos1192",
+   "name": "Cairn.Problems.erdos_1192"
+  },
+  {
+   "ref": "P-erdos-1194",
+   "module": "Cairn.Problems.Erdos1194",
+   "name": "Cairn.Problems.erdos_1194"
+  },
+  {
+   "ref": "P-erdos-1199",
+   "module": "Cairn.Problems.Erdos1199",
+   "name": "Cairn.Problems.erdos_1199"
+  },
+  {
+   "ref": "P-erdos-12",
+   "module": "Cairn.Problems.Erdos12",
+   "name": "Cairn.Problems.erdos_12"
+  },
+  {
+   "ref": "P-erdos-120",
+   "module": "Cairn.Problems.Erdos120",
+   "name": "Cairn.Problems.erdos_120"
+  },
+  {
+   "ref": "P-erdos-1201",
+   "module": "Cairn.Problems.Erdos1201",
+   "name": "Cairn.Problems.erdos_1201"
+  },
+  {
+   "ref": "P-erdos-1203",
+   "module": "Cairn.Problems.Erdos1203",
+   "name": "Cairn.Problems.erdos_1203"
+  },
+  {
+   "ref": "P-erdos-1207",
+   "module": "Cairn.Problems.Erdos1207",
+   "name": "Cairn.Problems.erdos_1207"
+  },
+  {
+   "ref": "P-erdos-1210",
+   "module": "Cairn.Problems.Erdos1210",
+   "name": "Cairn.Problems.erdos_1210"
+  },
+  {
+   "ref": "P-erdos-1212",
+   "module": "Cairn.Problems.Erdos1212",
+   "name": "Cairn.Problems.erdos_1212"
+  },
+  {
+   "ref": "P-erdos-124",
+   "module": "Cairn.Problems.Erdos124",
+   "name": "Cairn.Problems.erdos_124"
+  },
+  {
+   "ref": "P-erdos-128",
+   "module": "Cairn.Problems.Erdos128",
+   "name": "Cairn.Problems.erdos_128"
+  },
+  {
+   "ref": "P-erdos-137",
+   "module": "Cairn.Problems.Erdos137",
+   "name": "Cairn.Problems.erdos_137"
+  },
+  {
+   "ref": "P-erdos-138",
+   "module": "Cairn.Problems.Erdos138",
+   "name": "Cairn.Problems.erdos_138"
+  },
+  {
+   "ref": "P-erdos-141",
+   "module": "Cairn.Problems.Erdos141",
+   "name": "Cairn.Problems.erdos_141"
+  },
+  {
+   "ref": "P-erdos-142",
+   "module": "Cairn.Problems.Erdos142",
+   "name": "Cairn.Problems.erdos_142"
+  },
+  {
+   "ref": "P-erdos-143",
+   "module": "Cairn.Problems.Erdos143",
+   "name": "Cairn.Problems.erdos_143"
+  },
+  {
+   "ref": "P-erdos-145",
+   "module": "Cairn.Problems.Erdos145",
+   "name": "Cairn.Problems.erdos_145"
+  },
+  {
+   "ref": "P-erdos-148",
+   "module": "Cairn.Problems.Erdos148",
+   "name": "Cairn.Problems.erdos_148"
+  },
+  {
+   "ref": "P-erdos-15",
+   "module": "Cairn.Problems.Erdos15",
+   "name": "Cairn.Problems.erdos_15"
+  },
+  {
+   "ref": "P-erdos-151",
+   "module": "Cairn.Problems.Erdos151",
+   "name": "Cairn.Problems.erdos_151"
+  },
+  {
+   "ref": "P-erdos-153",
+   "module": "Cairn.Problems.Erdos153",
+   "name": "Cairn.Problems.erdos_153"
+  },
+  {
+   "ref": "P-erdos-155",
+   "module": "Cairn.Problems.Erdos155",
+   "name": "Cairn.Problems.erdos_155"
+  },
+  {
+   "ref": "P-erdos-156",
+   "module": "Cairn.Problems.Erdos156",
+   "name": "Cairn.Problems.erdos_156"
+  },
+  {
+   "ref": "P-erdos-158",
+   "module": "Cairn.Problems.Erdos158",
+   "name": "Cairn.Problems.erdos_158"
+  },
+  {
+   "ref": "P-erdos-159",
+   "module": "Cairn.Problems.Erdos159",
+   "name": "Cairn.Problems.erdos_159"
+  },
+  {
+   "ref": "P-erdos-162",
+   "module": "Cairn.Problems.Erdos162",
+   "name": "Cairn.Problems.erdos_162"
+  },
+  {
+   "ref": "P-erdos-165",
+   "module": "Cairn.Problems.Erdos165",
+   "name": "Cairn.Problems.erdos_165"
+  },
+  {
+   "ref": "P-erdos-17",
+   "module": "Cairn.Problems.Erdos17",
+   "name": "Cairn.Problems.erdos_17"
+  },
+  {
+   "ref": "P-erdos-170",
+   "module": "Cairn.Problems.Erdos170",
+   "name": "Cairn.Problems.erdos_170"
+  },
+  {
+   "ref": "P-erdos-172",
+   "module": "Cairn.Problems.Erdos172",
+   "name": "Cairn.Problems.erdos_172"
+  },
+  {
+   "ref": "P-erdos-173",
+   "module": "Cairn.Problems.Erdos173",
+   "name": "Cairn.Problems.erdos_173"
+  },
+  {
+   "ref": "P-erdos-174",
+   "module": "Cairn.Problems.Erdos174",
+   "name": "Cairn.Problems.erdos_174"
+  },
+  {
+   "ref": "P-erdos-181",
+   "module": "Cairn.Problems.Erdos181",
+   "name": "Cairn.Problems.erdos_181"
+  },
+  {
+   "ref": "P-erdos-184",
+   "module": "Cairn.Problems.Erdos184",
+   "name": "Cairn.Problems.erdos_184"
+  },
+  {
+   "ref": "P-erdos-188",
+   "module": "Cairn.Problems.Erdos188",
+   "name": "Cairn.Problems.erdos_188"
+  },
+  {
+   "ref": "P-erdos-19",
+   "module": "Cairn.Problems.Erdos19",
+   "name": "Cairn.Problems.erdos_19"
+  },
+  {
+   "ref": "P-erdos-195",
+   "module": "Cairn.Problems.Erdos195",
+   "name": "Cairn.Problems.erdos_195"
+  },
+  {
+   "ref": "P-erdos-196",
+   "module": "Cairn.Problems.Erdos196",
+   "name": "Cairn.Problems.erdos_196"
+  },
+  {
+   "ref": "P-erdos-197",
+   "module": "Cairn.Problems.Erdos197",
+   "name": "Cairn.Problems.erdos_197"
+  },
+  {
+   "ref": "P-erdos-200",
+   "module": "Cairn.Problems.Erdos200",
+   "name": "Cairn.Problems.erdos_200"
+  },
+  {
+   "ref": "P-erdos-203",
+   "module": "Cairn.Problems.Erdos203",
+   "name": "Cairn.Problems.erdos_203"
+  },
+  {
+   "ref": "P-erdos-212",
+   "module": "Cairn.Problems.Erdos212",
+   "name": "Cairn.Problems.erdos_212"
+  },
+  {
+   "ref": "P-erdos-213",
+   "module": "Cairn.Problems.Erdos213",
+   "name": "Cairn.Problems.erdos_213"
+  },
+  {
+   "ref": "P-erdos-217",
+   "module": "Cairn.Problems.Erdos217",
+   "name": "Cairn.Problems.erdos_217"
+  },
+  {
+   "ref": "P-erdos-23",
+   "module": "Cairn.Problems.Erdos23",
+   "name": "Cairn.Problems.erdos_23"
+  },
+  {
+   "ref": "P-erdos-233",
+   "module": "Cairn.Problems.Erdos233",
+   "name": "Cairn.Problems.erdos_233"
+  },
+  {
+   "ref": "P-erdos-234",
+   "module": "Cairn.Problems.Erdos234",
+   "name": "Cairn.Problems.erdos_234"
+  },
+  {
+   "ref": "P-erdos-236",
+   "module": "Cairn.Problems.Erdos236",
+   "name": "Cairn.Problems.erdos_236"
+  },
+  {
+   "ref": "P-erdos-238",
+   "module": "Cairn.Problems.Erdos238",
+   "name": "Cairn.Problems.erdos_238"
+  },
+  {
+   "ref": "P-erdos-241",
+   "module": "Cairn.Problems.Erdos241",
+   "name": "Cairn.Problems.erdos_241"
+  },
+  {
+   "ref": "P-erdos-243",
+   "module": "Cairn.Problems.Erdos243",
+   "name": "Cairn.Problems.erdos_243"
+  },
+  {
+   "ref": "P-erdos-244",
+   "module": "Cairn.Problems.Erdos244",
+   "name": "Cairn.Problems.erdos_244"
+  },
+  {
+   "ref": "P-erdos-247",
+   "module": "Cairn.Problems.Erdos247",
+   "name": "Cairn.Problems.erdos_247"
+  },
+  {
+   "ref": "P-erdos-249",
+   "module": "Cairn.Problems.Erdos249",
+   "name": "Cairn.Problems.erdos_249"
+  },
+  {
+   "ref": "P-erdos-25",
+   "module": "Cairn.Problems.Erdos25",
+   "name": "Cairn.Problems.erdos_25"
+  },
+  {
+   "ref": "P-erdos-251",
+   "module": "Cairn.Problems.Erdos251",
+   "name": "Cairn.Problems.erdos_251"
+  },
+  {
+   "ref": "P-erdos-252",
+   "module": "Cairn.Problems.Erdos252",
+   "name": "Cairn.Problems.erdos_252"
+  },
+  {
+   "ref": "P-erdos-257",
+   "module": "Cairn.Problems.Erdos257",
+   "name": "Cairn.Problems.erdos_257"
+  },
+  {
+   "ref": "P-erdos-263",
+   "module": "Cairn.Problems.Erdos263",
+   "name": "Cairn.Problems.erdos_263"
+  },
+  {
+   "ref": "P-erdos-264",
+   "module": "Cairn.Problems.Erdos264",
+   "name": "Cairn.Problems.erdos_264"
+  },
+  {
+   "ref": "P-erdos-272",
+   "module": "Cairn.Problems.Erdos272",
+   "name": "Cairn.Problems.erdos_272"
+  },
+  {
+   "ref": "P-erdos-273",
+   "module": "Cairn.Problems.Erdos273",
+   "name": "Cairn.Problems.erdos_273"
+  },
+  {
+   "ref": "P-erdos-276",
+   "module": "Cairn.Problems.Erdos276",
+   "name": "Cairn.Problems.erdos_276"
+  },
+  {
+   "ref": "P-erdos-279",
+   "module": "Cairn.Problems.Erdos279",
+   "name": "Cairn.Problems.erdos_279"
+  },
+  {
+   "ref": "P-erdos-28",
+   "module": "Cairn.Problems.Erdos28",
+   "name": "Cairn.Problems.erdos_28"
+  },
+  {
+   "ref": "P-erdos-282",
+   "module": "Cairn.Problems.Erdos282",
+   "name": "Cairn.Problems.erdos_282"
+  },
+  {
+   "ref": "P-erdos-287",
+   "module": "Cairn.Problems.Erdos287",
+   "name": "Cairn.Problems.erdos_287"
+  },
+  {
+   "ref": "P-erdos-288",
+   "module": "Cairn.Problems.Erdos288",
+   "name": "Cairn.Problems.erdos_288"
+  },
+  {
+   "ref": "P-erdos-289",
+   "module": "Cairn.Problems.Erdos289",
+   "name": "Cairn.Problems.erdos_289"
+  },
+  {
+   "ref": "P-erdos-291",
+   "module": "Cairn.Problems.Erdos291",
+   "name": "Cairn.Problems.erdos_291"
+  },
+  {
+   "ref": "P-erdos-295",
+   "module": "Cairn.Problems.Erdos295",
+   "name": "Cairn.Problems.erdos_295"
+  },
+  {
+   "ref": "P-erdos-3",
+   "module": "Cairn.Problems.Erdos3",
+   "name": "Cairn.Problems.erdos_3"
+  },
+  {
+   "ref": "P-erdos-30",
+   "module": "Cairn.Problems.Erdos30",
+   "name": "Cairn.Problems.erdos_30"
+  },
+  {
+   "ref": "P-erdos-302",
+   "module": "Cairn.Problems.Erdos302",
+   "name": "Cairn.Problems.erdos_302"
+  },
+  {
+   "ref": "P-erdos-304",
+   "module": "Cairn.Problems.Erdos304",
+   "name": "Cairn.Problems.erdos_304"
+  },
+  {
+   "ref": "P-erdos-306",
+   "module": "Cairn.Problems.Erdos306",
+   "name": "Cairn.Problems.erdos_306"
+  },
+  {
+   "ref": "P-erdos-307",
+   "module": "Cairn.Problems.Erdos307",
+   "name": "Cairn.Problems.erdos_307"
+  },
+  {
+   "ref": "P-erdos-311",
+   "module": "Cairn.Problems.Erdos311",
+   "name": "Cairn.Problems.erdos_311"
+  },
+  {
+   "ref": "P-erdos-312",
+   "module": "Cairn.Problems.Erdos312",
+   "name": "Cairn.Problems.erdos_312"
+  },
+  {
+   "ref": "P-erdos-313",
+   "module": "Cairn.Problems.Erdos313",
+   "name": "Cairn.Problems.erdos_313"
+  },
+  {
+   "ref": "P-erdos-317",
+   "module": "Cairn.Problems.Erdos317",
+   "name": "Cairn.Problems.erdos_317"
+  },
+  {
+   "ref": "P-erdos-319",
+   "module": "Cairn.Problems.Erdos319",
+   "name": "Cairn.Problems.erdos_319"
+  },
+  {
+   "ref": "P-erdos-32",
+   "module": "Cairn.Problems.Erdos32",
+   "name": "Cairn.Problems.erdos_32"
+  },
+  {
+   "ref": "P-erdos-322",
+   "module": "Cairn.Problems.Erdos322",
+   "name": "Cairn.Problems.erdos_322"
+  },
+  {
+   "ref": "P-erdos-324",
+   "module": "Cairn.Problems.Erdos324",
+   "name": "Cairn.Problems.erdos_324"
+  },
+  {
+   "ref": "P-erdos-325",
+   "module": "Cairn.Problems.Erdos325",
+   "name": "Cairn.Problems.erdos_325"
+  },
+  {
+   "ref": "P-erdos-326",
+   "module": "Cairn.Problems.Erdos326",
+   "name": "Cairn.Problems.erdos_326"
+  },
+  {
+   "ref": "P-erdos-329",
+   "module": "Cairn.Problems.Erdos329",
+   "name": "Cairn.Problems.erdos_329"
+  },
+  {
+   "ref": "P-erdos-33",
+   "module": "Cairn.Problems.Erdos33",
+   "name": "Cairn.Problems.erdos_33"
+  },
+  {
+   "ref": "P-erdos-332",
+   "module": "Cairn.Problems.Erdos332",
+   "name": "Cairn.Problems.erdos_332"
+  },
+  {
+   "ref": "P-erdos-338",
+   "module": "Cairn.Problems.Erdos338",
+   "name": "Cairn.Problems.erdos_338"
+  },
+  {
+   "ref": "P-erdos-340",
+   "module": "Cairn.Problems.Erdos340",
+   "name": "Cairn.Problems.erdos_340"
+  },
+  {
+   "ref": "P-erdos-345",
+   "module": "Cairn.Problems.Erdos345",
+   "name": "Cairn.Problems.erdos_345"
+  },
+  {
+   "ref": "P-erdos-348",
+   "module": "Cairn.Problems.Erdos348",
+   "name": "Cairn.Problems.erdos_348"
+  },
+  {
+   "ref": "P-erdos-352",
+   "module": "Cairn.Problems.Erdos352",
+   "name": "Cairn.Problems.erdos_352"
+  },
+  {
+   "ref": "P-erdos-354",
+   "module": "Cairn.Problems.Erdos354",
+   "name": "Cairn.Problems.erdos_354"
+  },
+  {
+   "ref": "P-erdos-361",
+   "module": "Cairn.Problems.Erdos361",
+   "name": "Cairn.Problems.erdos_361"
+  },
+  {
+   "ref": "P-erdos-364",
+   "module": "Cairn.Problems.Erdos364",
+   "name": "Cairn.Problems.erdos_364"
+  },
+  {
+   "ref": "P-erdos-365",
+   "module": "Cairn.Problems.Erdos365",
+   "name": "Cairn.Problems.erdos_365"
+  },
+  {
+   "ref": "P-erdos-366",
+   "module": "Cairn.Problems.Erdos366",
+   "name": "Cairn.Problems.erdos_366"
+  },
+  {
+   "ref": "P-erdos-367",
+   "module": "Cairn.Problems.Erdos367",
+   "name": "Cairn.Problems.erdos_367"
+  },
+  {
+   "ref": "P-erdos-371",
+   "module": "Cairn.Problems.Erdos371",
+   "name": "Cairn.Problems.erdos_371"
+  },
+  {
+   "ref": "P-erdos-373",
+   "module": "Cairn.Problems.Erdos373",
+   "name": "Cairn.Problems.erdos_373"
+  },
+  {
+   "ref": "P-erdos-375",
+   "module": "Cairn.Problems.Erdos375",
+   "name": "Cairn.Problems.erdos_375"
+  },
+  {
+   "ref": "P-erdos-376",
+   "module": "Cairn.Problems.Erdos376",
+   "name": "Cairn.Problems.erdos_376"
+  },
+  {
+   "ref": "P-erdos-377",
+   "module": "Cairn.Problems.Erdos377",
+   "name": "Cairn.Problems.erdos_377"
+  },
+  {
+   "ref": "P-erdos-383",
+   "module": "Cairn.Problems.Erdos383",
+   "name": "Cairn.Problems.erdos_383"
+  },
+  {
+   "ref": "P-erdos-386",
+   "module": "Cairn.Problems.Erdos386",
+   "name": "Cairn.Problems.erdos_386"
+  },
+  {
+   "ref": "P-erdos-388",
+   "module": "Cairn.Problems.Erdos388",
+   "name": "Cairn.Problems.erdos_388"
+  },
+  {
+   "ref": "P-erdos-389",
+   "module": "Cairn.Problems.Erdos389",
+   "name": "Cairn.Problems.erdos_389"
+  },
+  {
+   "ref": "P-erdos-39",
+   "module": "Cairn.Problems.Erdos39",
+   "name": "Cairn.Problems.erdos_39"
+  },
+  {
+   "ref": "P-erdos-390",
+   "module": "Cairn.Problems.Erdos390",
+   "name": "Cairn.Problems.erdos_390"
+  },
+  {
+   "ref": "P-erdos-393",
+   "module": "Cairn.Problems.Erdos393",
+   "name": "Cairn.Problems.erdos_393"
+  },
+  {
+   "ref": "P-erdos-396",
+   "module": "Cairn.Problems.Erdos396",
+   "name": "Cairn.Problems.erdos_396"
+  },
+  {
+   "ref": "P-erdos-398",
+   "module": "Cairn.Problems.Erdos398",
+   "name": "Cairn.Problems.erdos_398"
+  },
+  {
+   "ref": "P-erdos-40",
+   "module": "Cairn.Problems.Erdos40",
+   "name": "Cairn.Problems.erdos_40"
+  },
+  {
+   "ref": "P-erdos-406",
+   "module": "Cairn.Problems.Erdos406",
+   "name": "Cairn.Problems.erdos_406"
+  },
+  {
+   "ref": "P-erdos-41",
+   "module": "Cairn.Problems.Erdos41",
+   "name": "Cairn.Problems.erdos_41"
+  },
+  {
+   "ref": "P-erdos-410",
+   "module": "Cairn.Problems.Erdos410",
+   "name": "Cairn.Problems.erdos_410"
+  },
+  {
+   "ref": "P-erdos-412",
+   "module": "Cairn.Problems.Erdos412",
+   "name": "Cairn.Problems.erdos_412"
+  },
+  {
+   "ref": "P-erdos-413",
+   "module": "Cairn.Problems.Erdos413",
+   "name": "Cairn.Problems.erdos_413"
+  },
+  {
+   "ref": "P-erdos-414",
+   "module": "Cairn.Problems.Erdos414",
+   "name": "Cairn.Problems.erdos_414"
+  },
+  {
+   "ref": "P-erdos-416",
+   "module": "Cairn.Problems.Erdos416",
+   "name": "Cairn.Problems.erdos_416"
+  },
+  {
+   "ref": "P-erdos-422",
+   "module": "Cairn.Problems.Erdos422",
+   "name": "Cairn.Problems.erdos_422"
+  },
+  {
+   "ref": "P-erdos-423",
+   "module": "Cairn.Problems.Erdos423",
+   "name": "Cairn.Problems.erdos_423"
+  },
+  {
+   "ref": "P-erdos-428",
+   "module": "Cairn.Problems.Erdos428",
+   "name": "Cairn.Problems.erdos_428"
+  },
+  {
+   "ref": "P-erdos-430",
+   "module": "Cairn.Problems.Erdos430",
+   "name": "Cairn.Problems.erdos_430"
+  },
+  {
+   "ref": "P-erdos-431",
+   "module": "Cairn.Problems.Erdos431",
+   "name": "Cairn.Problems.erdos_431"
+  },
+  {
+   "ref": "P-erdos-436",
+   "module": "Cairn.Problems.Erdos436",
+   "name": "Cairn.Problems.erdos_436"
+  },
+  {
+   "ref": "P-erdos-44",
+   "module": "Cairn.Problems.Erdos44",
+   "name": "Cairn.Problems.erdos_44"
+  },
+  {
+   "ref": "P-erdos-445",
+   "module": "Cairn.Problems.Erdos445",
+   "name": "Cairn.Problems.erdos_445"
+  },
+  {
+   "ref": "P-erdos-450",
+   "module": "Cairn.Problems.Erdos450",
+   "name": "Cairn.Problems.erdos_450"
+  },
+  {
+   "ref": "P-erdos-452",
+   "module": "Cairn.Problems.Erdos452",
+   "name": "Cairn.Problems.erdos_452"
+  },
+  {
+   "ref": "P-erdos-454",
+   "module": "Cairn.Problems.Erdos454",
+   "name": "Cairn.Problems.erdos_454"
+  },
+  {
+   "ref": "P-erdos-455",
+   "module": "Cairn.Problems.Erdos455",
+   "name": "Cairn.Problems.erdos_455"
+  },
+  {
+   "ref": "P-erdos-458",
+   "module": "Cairn.Problems.Erdos458",
+   "name": "Cairn.Problems.erdos_458"
+  },
+  {
+   "ref": "P-erdos-461",
+   "module": "Cairn.Problems.Erdos461",
+   "name": "Cairn.Problems.erdos_461"
+  },
+  {
+   "ref": "P-erdos-462",
+   "module": "Cairn.Problems.Erdos462",
+   "name": "Cairn.Problems.erdos_462"
+  },
+  {
+   "ref": "P-erdos-463",
+   "module": "Cairn.Problems.Erdos463",
+   "name": "Cairn.Problems.erdos_463"
+  },
+  {
+   "ref": "P-erdos-467",
+   "module": "Cairn.Problems.Erdos467",
+   "name": "Cairn.Problems.erdos_467"
+  },
+  {
+   "ref": "P-erdos-472",
+   "module": "Cairn.Problems.Erdos472",
+   "name": "Cairn.Problems.erdos_472"
+  },
+  {
+   "ref": "P-erdos-478",
+   "module": "Cairn.Problems.Erdos478",
+   "name": "Cairn.Problems.erdos_478"
+  },
+  {
+   "ref": "P-erdos-479",
+   "module": "Cairn.Problems.Erdos479",
+   "name": "Cairn.Problems.erdos_479"
+  },
+  {
+   "ref": "P-erdos-483",
+   "module": "Cairn.Problems.Erdos483",
+   "name": "Cairn.Problems.erdos_483"
+  },
+  {
+   "ref": "P-erdos-488",
+   "module": "Cairn.Problems.Erdos488",
+   "name": "Cairn.Problems.erdos_488"
+  },
+  {
+   "ref": "P-erdos-495",
+   "module": "Cairn.Problems.Erdos495",
+   "name": "Cairn.Problems.erdos_495"
+  },
+  {
+   "ref": "P-erdos-5",
+   "module": "Cairn.Problems.Erdos5",
+   "name": "Cairn.Problems.erdos_5"
+  },
+  {
+   "ref": "P-erdos-50",
+   "module": "Cairn.Problems.Erdos50",
+   "name": "Cairn.Problems.erdos_50"
+  },
+  {
+   "ref": "P-erdos-500",
+   "module": "Cairn.Problems.Erdos500",
+   "name": "Cairn.Problems.erdos_500"
+  },
+  {
+   "ref": "P-erdos-501",
+   "module": "Cairn.Problems.Erdos501",
+   "name": "Cairn.Problems.erdos_501"
+  },
+  {
+   "ref": "P-erdos-503",
+   "module": "Cairn.Problems.Erdos503",
+   "name": "Cairn.Problems.erdos_503"
+  },
+  {
+   "ref": "P-erdos-506",
+   "module": "Cairn.Problems.Erdos506",
+   "name": "Cairn.Problems.erdos_506"
+  },
+  {
+   "ref": "P-erdos-508",
+   "module": "Cairn.Problems.Erdos508",
+   "name": "Cairn.Problems.erdos_508"
+  },
+  {
+   "ref": "P-erdos-509",
+   "module": "Cairn.Problems.Erdos509",
+   "name": "Cairn.Problems.erdos_509"
+  },
+  {
+   "ref": "P-erdos-51",
+   "module": "Cairn.Problems.Erdos51",
+   "name": "Cairn.Problems.erdos_51"
+  },
+  {
+   "ref": "P-erdos-510",
+   "module": "Cairn.Problems.Erdos510",
+   "name": "Cairn.Problems.erdos_510"
+  },
+  {
+   "ref": "P-erdos-513",
+   "module": "Cairn.Problems.Erdos513",
+   "name": "Cairn.Problems.erdos_513"
+  },
+  {
+   "ref": "P-erdos-517",
+   "module": "Cairn.Problems.Erdos517",
+   "name": "Cairn.Problems.erdos_517"
+  },
+  {
+   "ref": "P-erdos-52",
+   "module": "Cairn.Problems.Erdos52",
+   "name": "Cairn.Problems.erdos_52"
+  },
+  {
+   "ref": "P-erdos-522",
+   "module": "Cairn.Problems.Erdos522",
+   "name": "Cairn.Problems.erdos_522"
+  },
+  {
+   "ref": "P-erdos-535",
+   "module": "Cairn.Problems.Erdos535",
+   "name": "Cairn.Problems.erdos_535"
+  },
+  {
+   "ref": "P-erdos-536",
+   "module": "Cairn.Problems.Erdos536",
+   "name": "Cairn.Problems.erdos_536"
+  },
+  {
+   "ref": "P-erdos-538",
+   "module": "Cairn.Problems.Erdos538",
+   "name": "Cairn.Problems.erdos_538"
+  },
+  {
+   "ref": "P-erdos-539",
+   "module": "Cairn.Problems.Erdos539",
+   "name": "Cairn.Problems.erdos_539"
+  },
+  {
+   "ref": "P-erdos-545",
+   "module": "Cairn.Problems.Erdos545",
+   "name": "Cairn.Problems.erdos_545"
+  },
+  {
+   "ref": "P-erdos-551",
+   "module": "Cairn.Problems.Erdos551",
+   "name": "Cairn.Problems.erdos_551"
+  },
+  {
+   "ref": "P-erdos-554",
+   "module": "Cairn.Problems.Erdos554",
+   "name": "Cairn.Problems.erdos_554"
+  },
+  {
+   "ref": "P-erdos-555",
+   "module": "Cairn.Problems.Erdos555",
+   "name": "Cairn.Problems.erdos_555"
+  },
+  {
+   "ref": "P-erdos-556",
+   "module": "Cairn.Problems.Erdos556",
+   "name": "Cairn.Problems.erdos_556"
+  },
+  {
+   "ref": "P-erdos-560",
+   "module": "Cairn.Problems.Erdos560",
+   "name": "Cairn.Problems.erdos_560"
+  },
+  {
+   "ref": "P-erdos-561",
+   "module": "Cairn.Problems.Erdos561",
+   "name": "Cairn.Problems.erdos_561"
+  },
+  {
+   "ref": "P-erdos-562",
+   "module": "Cairn.Problems.Erdos562",
+   "name": "Cairn.Problems.erdos_562"
+  },
+  {
+   "ref": "P-erdos-563",
+   "module": "Cairn.Problems.Erdos563",
+   "name": "Cairn.Problems.erdos_563"
+  },
+  {
+   "ref": "P-erdos-564",
+   "module": "Cairn.Problems.Erdos564",
+   "name": "Cairn.Problems.erdos_564"
+  },
+  {
+   "ref": "P-erdos-566",
+   "module": "Cairn.Problems.Erdos566",
+   "name": "Cairn.Problems.erdos_566"
+  },
+  {
+   "ref": "P-erdos-568",
+   "module": "Cairn.Problems.Erdos568",
+   "name": "Cairn.Problems.erdos_568"
+  },
+  {
+   "ref": "P-erdos-569",
+   "module": "Cairn.Problems.Erdos569",
+   "name": "Cairn.Problems.erdos_569"
+  },
+  {
+   "ref": "P-erdos-572",
+   "module": "Cairn.Problems.Erdos572",
+   "name": "Cairn.Problems.erdos_572"
+  },
+  {
+   "ref": "P-erdos-573",
+   "module": "Cairn.Problems.Erdos573",
+   "name": "Cairn.Problems.erdos_573"
+  },
+  {
+   "ref": "P-erdos-579",
+   "module": "Cairn.Problems.Erdos579",
+   "name": "Cairn.Problems.erdos_579"
+  },
+  {
+   "ref": "P-erdos-583",
+   "module": "Cairn.Problems.Erdos583",
+   "name": "Cairn.Problems.erdos_583"
+  },
+  {
+   "ref": "P-erdos-588",
+   "module": "Cairn.Problems.Erdos588",
+   "name": "Cairn.Problems.erdos_588"
+  },
+  {
+   "ref": "P-erdos-592",
+   "module": "Cairn.Problems.Erdos592",
+   "name": "Cairn.Problems.erdos_592"
+  },
+  {
+   "ref": "P-erdos-593",
+   "module": "Cairn.Problems.Erdos593",
+   "name": "Cairn.Problems.erdos_593"
+  },
+  {
+   "ref": "P-erdos-595",
+   "module": "Cairn.Problems.Erdos595",
+   "name": "Cairn.Problems.erdos_595"
+  },
+  {
+   "ref": "P-erdos-596",
+   "module": "Cairn.Problems.Erdos596",
+   "name": "Cairn.Problems.erdos_596"
+  },
+  {
+   "ref": "P-erdos-597",
+   "module": "Cairn.Problems.Erdos597",
+   "name": "Cairn.Problems.erdos_597"
+  },
+  {
+   "ref": "P-erdos-598",
+   "module": "Cairn.Problems.Erdos598",
+   "name": "Cairn.Problems.erdos_598"
+  },
+  {
+   "ref": "P-erdos-60",
+   "module": "Cairn.Problems.Erdos60",
+   "name": "Cairn.Problems.erdos_60"
+  },
+  {
+   "ref": "P-erdos-602",
+   "module": "Cairn.Problems.Erdos602",
+   "name": "Cairn.Problems.erdos_602"
+  },
+  {
+   "ref": "P-erdos-609",
+   "module": "Cairn.Problems.Erdos609",
+   "name": "Cairn.Problems.erdos_609"
+  },
+  {
+   "ref": "P-erdos-61",
+   "module": "Cairn.Problems.Erdos61",
+   "name": "Cairn.Problems.erdos_61"
+  },
+  {
+   "ref": "P-erdos-614",
+   "module": "Cairn.Problems.Erdos614",
+   "name": "Cairn.Problems.erdos_614"
+  },
+  {
+   "ref": "P-erdos-616",
+   "module": "Cairn.Problems.Erdos616",
+   "name": "Cairn.Problems.erdos_616"
+  },
+  {
+   "ref": "P-erdos-617",
+   "module": "Cairn.Problems.Erdos617",
+   "name": "Cairn.Problems.erdos_617"
+  },
+  {
+   "ref": "P-erdos-623",
+   "module": "Cairn.Problems.Erdos623",
+   "name": "Cairn.Problems.erdos_623"
+  },
+  {
+   "ref": "P-erdos-624",
+   "module": "Cairn.Problems.Erdos624",
+   "name": "Cairn.Problems.erdos_624"
+  },
+  {
+   "ref": "P-erdos-627",
+   "module": "Cairn.Problems.Erdos627",
+   "name": "Cairn.Problems.erdos_627"
+  },
+  {
+   "ref": "P-erdos-628",
+   "module": "Cairn.Problems.Erdos628",
+   "name": "Cairn.Problems.erdos_628"
+  },
+  {
+   "ref": "P-erdos-629",
+   "module": "Cairn.Problems.Erdos629",
+   "name": "Cairn.Problems.erdos_629"
+  },
+  {
+   "ref": "P-erdos-64",
+   "module": "Cairn.Problems.Erdos64",
+   "name": "Cairn.Problems.erdos_64"
+  },
+  {
+   "ref": "P-erdos-640",
+   "module": "Cairn.Problems.Erdos640",
+   "name": "Cairn.Problems.erdos_640"
+  },
+  {
+   "ref": "P-erdos-642",
+   "module": "Cairn.Problems.Erdos642",
+   "name": "Cairn.Problems.erdos_642"
+  },
+  {
+   "ref": "P-erdos-647",
+   "module": "Cairn.Problems.Erdos647",
+   "name": "Cairn.Problems.erdos_647"
+  },
+  {
+   "ref": "P-erdos-65",
+   "module": "Cairn.Problems.Erdos65",
+   "name": "Cairn.Problems.erdos_65"
+  },
+  {
+   "ref": "P-erdos-653",
+   "module": "Cairn.Problems.Erdos653",
+   "name": "Cairn.Problems.erdos_653"
+  },
+  {
+   "ref": "P-erdos-654",
+   "module": "Cairn.Problems.Erdos654",
+   "name": "Cairn.Problems.erdos_654"
+  },
+  {
+   "ref": "P-erdos-657",
+   "module": "Cairn.Problems.Erdos657",
+   "name": "Cairn.Problems.erdos_657"
+  },
+  {
+   "ref": "P-erdos-66",
+   "module": "Cairn.Problems.Erdos66",
+   "name": "Cairn.Problems.erdos_66"
+  },
+  {
+   "ref": "P-erdos-660",
+   "module": "Cairn.Problems.Erdos660",
+   "name": "Cairn.Problems.erdos_660"
+  },
+  {
+   "ref": "P-erdos-661",
+   "module": "Cairn.Problems.Erdos661",
+   "name": "Cairn.Problems.erdos_661"
+  },
+  {
+   "ref": "P-erdos-663",
+   "module": "Cairn.Problems.Erdos663",
+   "name": "Cairn.Problems.erdos_663"
+  },
+  {
+   "ref": "P-erdos-665",
+   "module": "Cairn.Problems.Erdos665",
+   "name": "Cairn.Problems.erdos_665"
+  },
+  {
+   "ref": "P-erdos-667",
+   "module": "Cairn.Problems.Erdos667",
+   "name": "Cairn.Problems.erdos_667"
+  },
+  {
+   "ref": "P-erdos-668",
+   "module": "Cairn.Problems.Erdos668",
+   "name": "Cairn.Problems.erdos_668"
+  },
+  {
+   "ref": "P-erdos-670",
+   "module": "Cairn.Problems.Erdos670",
+   "name": "Cairn.Problems.erdos_670"
+  },
+  {
+   "ref": "P-erdos-672",
+   "module": "Cairn.Problems.Erdos672",
+   "name": "Cairn.Problems.erdos_672"
+  },
+  {
+   "ref": "P-erdos-676",
+   "module": "Cairn.Problems.Erdos676",
+   "name": "Cairn.Problems.erdos_676"
+  },
+  {
+   "ref": "P-erdos-677",
+   "module": "Cairn.Problems.Erdos677",
+   "name": "Cairn.Problems.erdos_677"
+  },
+  {
+   "ref": "P-erdos-679",
+   "module": "Cairn.Problems.Erdos679",
+   "name": "Cairn.Problems.erdos_679"
+  },
+  {
+   "ref": "P-erdos-68",
+   "module": "Cairn.Problems.Erdos68",
+   "name": "Cairn.Problems.erdos_68"
+  },
+  {
+   "ref": "P-erdos-681",
+   "module": "Cairn.Problems.Erdos681",
+   "name": "Cairn.Problems.erdos_681"
+  },
+  {
+   "ref": "P-erdos-683",
+   "module": "Cairn.Problems.Erdos683",
+   "name": "Cairn.Problems.erdos_683"
+  },
+  {
+   "ref": "P-erdos-686",
+   "module": "Cairn.Problems.Erdos686",
+   "name": "Cairn.Problems.erdos_686"
+  },
+  {
+   "ref": "P-erdos-689",
+   "module": "Cairn.Problems.Erdos689",
+   "name": "Cairn.Problems.erdos_689"
+  },
+  {
+   "ref": "P-erdos-691",
+   "module": "Cairn.Problems.Erdos691",
+   "name": "Cairn.Problems.erdos_691"
+  },
+  {
+   "ref": "P-erdos-695",
+   "module": "Cairn.Problems.Erdos695",
+   "name": "Cairn.Problems.erdos_695"
+  },
+  {
+   "ref": "P-erdos-7",
+   "module": "Cairn.Problems.Erdos7",
+   "name": "Cairn.Problems.erdos_7"
+  },
+  {
+   "ref": "P-erdos-701",
+   "module": "Cairn.Problems.Erdos701",
+   "name": "Cairn.Problems.erdos_701"
+  },
+  {
+   "ref": "P-erdos-704",
+   "module": "Cairn.Problems.Erdos704",
+   "name": "Cairn.Problems.erdos_704"
+  },
+  {
+   "ref": "P-erdos-706",
+   "module": "Cairn.Problems.Erdos706",
+   "name": "Cairn.Problems.erdos_706"
+  },
+  {
+   "ref": "P-erdos-709",
+   "module": "Cairn.Problems.Erdos709",
+   "name": "Cairn.Problems.erdos_709"
+  },
+  {
+   "ref": "P-erdos-710",
+   "module": "Cairn.Problems.Erdos710",
+   "name": "Cairn.Problems.erdos_710"
+  },
+  {
+   "ref": "P-erdos-711",
+   "module": "Cairn.Problems.Erdos711",
+   "name": "Cairn.Problems.erdos_711"
+  },
+  {
+   "ref": "P-erdos-712",
+   "module": "Cairn.Problems.Erdos712",
+   "name": "Cairn.Problems.erdos_712"
+  },
+  {
+   "ref": "P-erdos-714",
+   "module": "Cairn.Problems.Erdos714",
+   "name": "Cairn.Problems.erdos_714"
+  },
+  {
+   "ref": "P-erdos-719",
+   "module": "Cairn.Problems.Erdos719",
+   "name": "Cairn.Problems.erdos_719"
+  },
+  {
+   "ref": "P-erdos-723",
+   "module": "Cairn.Problems.Erdos723",
+   "name": "Cairn.Problems.erdos_723"
+  },
+  {
+   "ref": "P-erdos-724",
+   "module": "Cairn.Problems.Erdos724",
+   "name": "Cairn.Problems.erdos_724"
+  },
+  {
+   "ref": "P-erdos-725",
+   "module": "Cairn.Problems.Erdos725",
+   "name": "Cairn.Problems.erdos_725"
+  },
+  {
+   "ref": "P-erdos-726",
+   "module": "Cairn.Problems.Erdos726",
+   "name": "Cairn.Problems.erdos_726"
+  },
+  {
+   "ref": "P-erdos-727",
+   "module": "Cairn.Problems.Erdos727",
+   "name": "Cairn.Problems.erdos_727"
+  },
+  {
+   "ref": "P-erdos-731",
+   "module": "Cairn.Problems.Erdos731",
+   "name": "Cairn.Problems.erdos_731"
+  },
+  {
+   "ref": "P-erdos-734",
+   "module": "Cairn.Problems.Erdos734",
+   "name": "Cairn.Problems.erdos_734"
+  },
+  {
+   "ref": "P-erdos-740",
+   "module": "Cairn.Problems.Erdos740",
+   "name": "Cairn.Problems.erdos_740"
+  },
+  {
+   "ref": "P-erdos-742",
+   "module": "Cairn.Problems.Erdos742",
+   "name": "Cairn.Problems.erdos_742"
+  },
+  {
+   "ref": "P-erdos-743",
+   "module": "Cairn.Problems.Erdos743",
+   "name": "Cairn.Problems.erdos_743"
+  },
+  {
+   "ref": "P-erdos-749",
+   "module": "Cairn.Problems.Erdos749",
+   "name": "Cairn.Problems.erdos_749"
+  },
+  {
+   "ref": "P-erdos-75",
+   "module": "Cairn.Problems.Erdos75",
+   "name": "Cairn.Problems.erdos_75"
+  },
+  {
+   "ref": "P-erdos-757",
+   "module": "Cairn.Problems.Erdos757",
+   "name": "Cairn.Problems.erdos_757"
+  },
+  {
+   "ref": "P-erdos-77",
+   "module": "Cairn.Problems.Erdos77",
+   "name": "Cairn.Problems.erdos_77"
+  },
+  {
+   "ref": "P-erdos-773",
+   "module": "Cairn.Problems.Erdos773",
+   "name": "Cairn.Problems.erdos_773"
+  },
+  {
+   "ref": "P-erdos-774",
+   "module": "Cairn.Problems.Erdos774",
+   "name": "Cairn.Problems.erdos_774"
+  },
+  {
+   "ref": "P-erdos-779",
+   "module": "Cairn.Problems.Erdos779",
+   "name": "Cairn.Problems.erdos_779"
+  },
+  {
+   "ref": "P-erdos-78",
+   "module": "Cairn.Problems.Erdos78",
+   "name": "Cairn.Problems.erdos_78"
+  },
+  {
+   "ref": "P-erdos-787",
+   "module": "Cairn.Problems.Erdos787",
+   "name": "Cairn.Problems.erdos_787"
+  },
+  {
+   "ref": "P-erdos-789",
+   "module": "Cairn.Problems.Erdos789",
+   "name": "Cairn.Problems.erdos_789"
+  },
+  {
+   "ref": "P-erdos-80",
+   "module": "Cairn.Problems.Erdos80",
+   "name": "Cairn.Problems.erdos_80"
+  },
+  {
+   "ref": "P-erdos-802",
+   "module": "Cairn.Problems.Erdos802",
+   "name": "Cairn.Problems.erdos_802"
+  },
+  {
+   "ref": "P-erdos-81",
+   "module": "Cairn.Problems.Erdos81",
+   "name": "Cairn.Problems.erdos_81"
+  },
+  {
+   "ref": "P-erdos-810",
+   "module": "Cairn.Problems.Erdos810",
+   "name": "Cairn.Problems.erdos_810"
+  },
+  {
+   "ref": "P-erdos-813",
+   "module": "Cairn.Problems.Erdos813",
+   "name": "Cairn.Problems.erdos_813"
+  },
+  {
+   "ref": "P-erdos-817",
+   "module": "Cairn.Problems.Erdos817",
+   "name": "Cairn.Problems.erdos_817"
+  },
+  {
+   "ref": "P-erdos-819",
+   "module": "Cairn.Problems.Erdos819",
+   "name": "Cairn.Problems.erdos_819"
+  },
+  {
+   "ref": "P-erdos-82",
+   "module": "Cairn.Problems.Erdos82",
+   "name": "Cairn.Problems.erdos_82"
+  },
+  {
+   "ref": "P-erdos-820",
+   "module": "Cairn.Problems.Erdos820",
+   "name": "Cairn.Problems.erdos_820"
+  },
+  {
+   "ref": "P-erdos-821",
+   "module": "Cairn.Problems.Erdos821",
+   "name": "Cairn.Problems.erdos_821"
+  },
+  {
+   "ref": "P-erdos-826",
+   "module": "Cairn.Problems.Erdos826",
+   "name": "Cairn.Problems.erdos_826"
+  },
+  {
+   "ref": "P-erdos-827",
+   "module": "Cairn.Problems.Erdos827",
+   "name": "Cairn.Problems.erdos_827"
+  },
+  {
+   "ref": "P-erdos-828",
+   "module": "Cairn.Problems.Erdos828",
+   "name": "Cairn.Problems.erdos_828"
+  },
+  {
+   "ref": "P-erdos-829",
+   "module": "Cairn.Problems.Erdos829",
+   "name": "Cairn.Problems.erdos_829"
+  },
+  {
+   "ref": "P-erdos-831",
+   "module": "Cairn.Problems.Erdos831",
+   "name": "Cairn.Problems.erdos_831"
+  },
+  {
+   "ref": "P-erdos-835",
+   "module": "Cairn.Problems.Erdos835",
+   "name": "Cairn.Problems.erdos_835"
+  },
+  {
+   "ref": "P-erdos-837",
+   "module": "Cairn.Problems.Erdos837",
+   "name": "Cairn.Problems.erdos_837"
+  },
+  {
+   "ref": "P-erdos-840",
+   "module": "Cairn.Problems.Erdos840",
+   "name": "Cairn.Problems.erdos_840"
+  },
+  {
+   "ref": "P-erdos-849",
+   "module": "Cairn.Problems.Erdos849",
+   "name": "Cairn.Problems.erdos_849"
+  },
+  {
+   "ref": "P-erdos-85",
+   "module": "Cairn.Problems.Erdos85",
+   "name": "Cairn.Problems.erdos_85"
+  },
+  {
+   "ref": "P-erdos-850",
+   "module": "Cairn.Problems.Erdos850",
+   "name": "Cairn.Problems.erdos_850"
+  },
+  {
+   "ref": "P-erdos-855",
+   "module": "Cairn.Problems.Erdos855",
+   "name": "Cairn.Problems.erdos_855"
+  },
+  {
+   "ref": "P-erdos-856",
+   "module": "Cairn.Problems.Erdos856",
+   "name": "Cairn.Problems.erdos_856"
+  },
+  {
+   "ref": "P-erdos-857",
+   "module": "Cairn.Problems.Erdos857",
+   "name": "Cairn.Problems.erdos_857"
+  },
+  {
+   "ref": "P-erdos-859",
+   "module": "Cairn.Problems.Erdos859",
+   "name": "Cairn.Problems.erdos_859"
+  },
+  {
+   "ref": "P-erdos-86",
+   "module": "Cairn.Problems.Erdos86",
+   "name": "Cairn.Problems.erdos_86"
+  },
+  {
+   "ref": "P-erdos-860",
+   "module": "Cairn.Problems.Erdos860",
+   "name": "Cairn.Problems.erdos_860"
+  },
+  {
+   "ref": "P-erdos-864",
+   "module": "Cairn.Problems.Erdos864",
+   "name": "Cairn.Problems.erdos_864"
+  },
+  {
+   "ref": "P-erdos-872",
+   "module": "Cairn.Problems.Erdos872",
+   "name": "Cairn.Problems.erdos_872"
+  },
+  {
+   "ref": "P-erdos-873",
+   "module": "Cairn.Problems.Erdos873",
+   "name": "Cairn.Problems.erdos_873"
+  },
+  {
+   "ref": "P-erdos-875",
+   "module": "Cairn.Problems.Erdos875",
+   "name": "Cairn.Problems.erdos_875"
+  },
+  {
+   "ref": "P-erdos-881",
+   "module": "Cairn.Problems.Erdos881",
+   "name": "Cairn.Problems.erdos_881"
+  },
+  {
+   "ref": "P-erdos-883",
+   "module": "Cairn.Problems.Erdos883",
+   "name": "Cairn.Problems.erdos_883"
+  },
+  {
+   "ref": "P-erdos-885",
+   "module": "Cairn.Problems.Erdos885",
+   "name": "Cairn.Problems.erdos_885"
+  },
+  {
+   "ref": "P-erdos-886",
+   "module": "Cairn.Problems.Erdos886",
+   "name": "Cairn.Problems.erdos_886"
+  },
+  {
+   "ref": "P-erdos-889",
+   "module": "Cairn.Problems.Erdos889",
+   "name": "Cairn.Problems.erdos_889"
+  },
+  {
+   "ref": "P-erdos-89",
+   "module": "Cairn.Problems.Erdos89",
+   "name": "Cairn.Problems.erdos_89"
+  },
+  {
+   "ref": "P-erdos-891",
+   "module": "Cairn.Problems.Erdos891",
+   "name": "Cairn.Problems.erdos_891"
+  },
+  {
+   "ref": "P-erdos-893",
+   "module": "Cairn.Problems.Erdos893",
+   "name": "Cairn.Problems.erdos_893"
+  },
+  {
+   "ref": "P-erdos-9",
+   "module": "Cairn.Problems.Erdos9",
+   "name": "Cairn.Problems.erdos_9"
+  },
+  {
+   "ref": "P-erdos-901",
+   "module": "Cairn.Problems.Erdos901",
+   "name": "Cairn.Problems.erdos_901"
+  },
+  {
+   "ref": "P-erdos-902",
+   "module": "Cairn.Problems.Erdos902",
+   "name": "Cairn.Problems.erdos_902"
+  },
+  {
+   "ref": "P-erdos-906",
+   "module": "Cairn.Problems.Erdos906",
+   "name": "Cairn.Problems.erdos_906"
+  },
+  {
+   "ref": "P-erdos-91",
+   "module": "Cairn.Problems.Erdos91",
+   "name": "Cairn.Problems.erdos_91"
+  },
+  {
+   "ref": "P-erdos-911",
+   "module": "Cairn.Problems.Erdos911",
+   "name": "Cairn.Problems.erdos_911"
+  },
+  {
+   "ref": "P-erdos-912",
+   "module": "Cairn.Problems.Erdos912",
+   "name": "Cairn.Problems.erdos_912"
+  },
+  {
+   "ref": "P-erdos-913",
+   "module": "Cairn.Problems.Erdos913",
+   "name": "Cairn.Problems.erdos_913"
+  },
+  {
+   "ref": "P-erdos-917",
+   "module": "Cairn.Problems.Erdos917",
+   "name": "Cairn.Problems.erdos_917"
+  },
+  {
+   "ref": "P-erdos-930",
+   "module": "Cairn.Problems.Erdos930",
+   "name": "Cairn.Problems.erdos_930"
+  },
+  {
+   "ref": "P-erdos-931",
+   "module": "Cairn.Problems.Erdos931",
+   "name": "Cairn.Problems.erdos_931"
+  },
+  {
+   "ref": "P-erdos-932",
+   "module": "Cairn.Problems.Erdos932",
+   "name": "Cairn.Problems.erdos_932"
+  },
+  {
+   "ref": "P-erdos-933",
+   "module": "Cairn.Problems.Erdos933",
+   "name": "Cairn.Problems.erdos_933"
+  },
+  {
+   "ref": "P-erdos-934",
+   "module": "Cairn.Problems.Erdos934",
+   "name": "Cairn.Problems.erdos_934"
+  },
+  {
+   "ref": "P-erdos-938",
+   "module": "Cairn.Problems.Erdos938",
+   "name": "Cairn.Problems.erdos_938"
+  },
+  {
+   "ref": "P-erdos-939",
+   "module": "Cairn.Problems.Erdos939",
+   "name": "Cairn.Problems.erdos_939"
+  },
+  {
+   "ref": "P-erdos-940",
+   "module": "Cairn.Problems.Erdos940",
+   "name": "Cairn.Problems.erdos_940"
+  },
+  {
+   "ref": "P-erdos-942",
+   "module": "Cairn.Problems.Erdos942",
+   "name": "Cairn.Problems.erdos_942"
+  },
+  {
+   "ref": "P-erdos-943",
+   "module": "Cairn.Problems.Erdos943",
+   "name": "Cairn.Problems.erdos_943"
+  },
+  {
+   "ref": "P-erdos-944",
+   "module": "Cairn.Problems.Erdos944",
+   "name": "Cairn.Problems.erdos_944"
+  },
+  {
+   "ref": "P-erdos-945",
+   "module": "Cairn.Problems.Erdos945",
+   "name": "Cairn.Problems.erdos_945"
+  },
+  {
+   "ref": "P-erdos-949",
+   "module": "Cairn.Problems.Erdos949",
+   "name": "Cairn.Problems.erdos_949"
+  },
+  {
+   "ref": "P-erdos-951",
+   "module": "Cairn.Problems.Erdos951",
+   "name": "Cairn.Problems.erdos_951"
+  },
+  {
+   "ref": "P-erdos-952",
+   "module": "Cairn.Problems.Erdos952",
+   "name": "Cairn.Problems.erdos_952"
+  },
+  {
+   "ref": "P-erdos-954",
+   "module": "Cairn.Problems.Erdos954",
+   "name": "Cairn.Problems.erdos_954"
+  },
+  {
+   "ref": "P-erdos-955",
+   "module": "Cairn.Problems.Erdos955",
+   "name": "Cairn.Problems.erdos_955"
+  },
+  {
+   "ref": "P-erdos-959",
+   "module": "Cairn.Problems.Erdos959",
+   "name": "Cairn.Problems.erdos_959"
+  },
+  {
+   "ref": "P-erdos-96",
+   "module": "Cairn.Problems.Erdos96",
+   "name": "Cairn.Problems.erdos_96"
+  },
+  {
+   "ref": "P-erdos-961",
+   "module": "Cairn.Problems.Erdos961",
+   "name": "Cairn.Problems.erdos_961"
+  },
+  {
+   "ref": "P-erdos-962",
+   "module": "Cairn.Problems.Erdos962",
+   "name": "Cairn.Problems.erdos_962"
+  },
+  {
+   "ref": "P-erdos-968",
+   "module": "Cairn.Problems.Erdos968",
+   "name": "Cairn.Problems.erdos_968"
+  },
+  {
+   "ref": "P-erdos-969",
+   "module": "Cairn.Problems.Erdos969",
+   "name": "Cairn.Problems.erdos_969"
+  },
+  {
+   "ref": "P-erdos-97",
+   "module": "Cairn.Problems.Erdos97",
+   "name": "Cairn.Problems.erdos_97"
+  },
+  {
+   "ref": "P-erdos-970",
+   "module": "Cairn.Problems.Erdos970",
+   "name": "Cairn.Problems.erdos_970"
+  },
+  {
+   "ref": "P-erdos-971",
+   "module": "Cairn.Problems.Erdos971",
+   "name": "Cairn.Problems.erdos_971"
+  },
+  {
+   "ref": "P-erdos-972",
+   "module": "Cairn.Problems.Erdos972",
+   "name": "Cairn.Problems.erdos_972"
+  },
+  {
+   "ref": "P-erdos-975",
+   "module": "Cairn.Problems.Erdos975",
+   "name": "Cairn.Problems.erdos_975"
+  },
+  {
+   "ref": "P-erdos-979",
+   "module": "Cairn.Problems.Erdos979",
+   "name": "Cairn.Problems.erdos_979"
+  },
+  {
+   "ref": "P-erdos-98",
+   "module": "Cairn.Problems.Erdos98",
+   "name": "Cairn.Problems.erdos_98"
+  },
+  {
+   "ref": "P-erdos-982",
+   "module": "Cairn.Problems.Erdos982",
+   "name": "Cairn.Problems.erdos_982"
+  },
+  {
+   "ref": "P-erdos-983",
+   "module": "Cairn.Problems.Erdos983",
+   "name": "Cairn.Problems.erdos_983"
+  },
+  {
+   "ref": "P-erdos-985",
+   "module": "Cairn.Problems.Erdos985",
+   "name": "Cairn.Problems.erdos_985"
+  },
+  {
+   "ref": "P-erdos-99",
+   "module": "Cairn.Problems.Erdos99",
+   "name": "Cairn.Problems.erdos_99"
+  },
+  {
+   "ref": "P-erdos-995",
+   "module": "Cairn.Problems.Erdos995",
+   "name": "Cairn.Problems.erdos_995"
+  },
+  {
+   "ref": "P-erdos-996",
+   "module": "Cairn.Problems.Erdos996",
+   "name": "Cairn.Problems.erdos_996"
+  },
+  {
+   "ref": "P-erdos-moser",
+   "module": "Cairn.Problems.ErdosMoser",
+   "name": "Cairn.Problems.erdos_moser"
+  },
+  {
+   "ref": "P-erdos-straus-conjecture",
+   "module": "Cairn.Problems.ErdosStrausConjecture",
+   "name": "Cairn.Problems.erdos_straus_conjecture"
+  },
+  {
+   "ref": "P-erdos-ulam-problem",
+   "module": "Cairn.Problems.ErdosUlamProblem",
+   "name": "Cairn.Problems.erdos_ulam_problem"
+  },
+  {
+   "ref": "P-euler-sum-of-powers",
+   "module": "Cairn.Problems.EulerSumOfPowers",
+   "name": "Cairn.Problems.euler_sum_of_powers"
+  },
+  {
+   "ref": "P-factorial-prime",
+   "module": "Cairn.Problems.FactorialPrime",
+   "name": "Cairn.Problems.factorial_prime"
+  },
+  {
+   "ref": "P-feit-thompson-prime-conjecture",
+   "module": "Cairn.Problems.FeitThompsonPrimeConjecture",
+   "name": "Cairn.Problems.feit_thompson_prime_conjecture"
+  },
+  {
+   "ref": "P-fermat-catalan-conjecture",
+   "module": "Cairn.Problems.FermatCatalanConjecture",
+   "name": "Cairn.Problems.fermat_catalan_conjecture"
+  },
+  {
+   "ref": "P-fibonacci-primes",
+   "module": "Cairn.Problems.FibonacciPrimes",
+   "name": "Cairn.Problems.fibonacci_primes"
+  },
+  {
+   "ref": "P-firoozbakht",
+   "module": "Cairn.Problems.Firoozbakht",
+   "name": "Cairn.Problems.firoozbakht"
+  },
+  {
+   "ref": "P-fortune-conjecture",
+   "module": "Cairn.Problems.FortuneConjecture",
+   "name": "Cairn.Problems.fortune_conjecture"
+  },
+  {
+   "ref": "P-gap-conjecture",
+   "module": "Cairn.Problems.GapConjecture",
+   "name": "Cairn.Problems.gap_conjecture"
+  },
+  {
+   "ref": "P-gauss-circle-problem",
+   "module": "Cairn.Problems.GaussCircleProblem",
+   "name": "Cairn.Problems.gauss_circle_problem"
+  },
+  {
+   "ref": "P-gerstenhaber-three-matrices",
+   "module": "Cairn.Problems.GerstenhaberThreeMatrices",
+   "name": "Cairn.Problems.gerstenhaber_three_matrices"
+  },
+  {
+   "ref": "P-gilbreath",
+   "module": "Cairn.Problems.Gilbreath",
+   "name": "Cairn.Problems.gilbreath"
+  },
+  {
+   "ref": "P-goldbach-conjecture",
+   "module": "Cairn.Problems.GoldbachConjecture",
+   "name": "Cairn.Problems.goldbach_conjecture"
+  },
+  {
+   "ref": "P-goldbach-conjecture-formal",
+   "module": "Cairn.Problems.GoldbachConjectureFormal",
+   "name": "Cairn.Problems.goldbach_conjecture_formal"
+  },
+  {
+   "ref": "P-goodman-conjecture",
+   "module": "Cairn.Problems.GoodmanConjecture",
+   "name": "Cairn.Problems.goodman_conjecture"
+  },
+  {
+   "ref": "P-goormaghtigh",
+   "module": "Cairn.Problems.Goormaghtigh",
+   "name": "Cairn.Problems.goormaghtigh"
+  },
+  {
+   "ref": "P-graceful-tree-conjecture",
+   "module": "Cairn.Problems.GracefulTreeConjecture",
+   "name": "Cairn.Problems.graceful_tree_conjecture"
+  },
+  {
+   "ref": "P-green-1",
+   "module": "Cairn.Problems.Green1",
+   "name": "Cairn.Problems.green_1"
+  },
+  {
+   "ref": "P-green-12",
+   "module": "Cairn.Problems.Green12",
+   "name": "Cairn.Problems.green_12"
+  },
+  {
+   "ref": "P-green-15",
+   "module": "Cairn.Problems.Green15",
+   "name": "Cairn.Problems.green_15"
+  },
+  {
+   "ref": "P-green-18",
+   "module": "Cairn.Problems.Green18",
+   "name": "Cairn.Problems.green_18"
+  },
+  {
+   "ref": "P-green-2",
+   "module": "Cairn.Problems.Green2",
+   "name": "Cairn.Problems.green_2"
+  },
+  {
+   "ref": "P-green-21",
+   "module": "Cairn.Problems.Green21",
+   "name": "Cairn.Problems.green_21"
+  },
+  {
+   "ref": "P-green-22",
+   "module": "Cairn.Problems.Green22",
+   "name": "Cairn.Problems.green_22"
+  },
+  {
+   "ref": "P-green-28",
+   "module": "Cairn.Problems.Green28",
+   "name": "Cairn.Problems.green_28"
+  },
+  {
+   "ref": "P-green-32",
+   "module": "Cairn.Problems.Green32",
+   "name": "Cairn.Problems.green_32"
+  },
+  {
+   "ref": "P-green-33",
+   "module": "Cairn.Problems.Green33",
+   "name": "Cairn.Problems.green_33"
+  },
+  {
+   "ref": "P-green-36",
+   "module": "Cairn.Problems.Green36",
+   "name": "Cairn.Problems.green_36"
+  },
+  {
+   "ref": "P-green-38",
+   "module": "Cairn.Problems.Green38",
+   "name": "Cairn.Problems.green_38"
+  },
+  {
+   "ref": "P-green-39",
+   "module": "Cairn.Problems.Green39",
+   "name": "Cairn.Problems.green_39"
+  },
+  {
+   "ref": "P-green-4",
+   "module": "Cairn.Problems.Green4",
+   "name": "Cairn.Problems.green_4"
+  },
+  {
+   "ref": "P-green-41",
+   "module": "Cairn.Problems.Green41",
+   "name": "Cairn.Problems.green_41"
+  },
+  {
+   "ref": "P-green-42",
+   "module": "Cairn.Problems.Green42",
+   "name": "Cairn.Problems.green_42"
+  },
+  {
+   "ref": "P-green-43",
+   "module": "Cairn.Problems.Green43",
+   "name": "Cairn.Problems.green_43"
+  },
+  {
+   "ref": "P-green-44",
+   "module": "Cairn.Problems.Green44",
+   "name": "Cairn.Problems.green_44"
+  },
+  {
+   "ref": "P-green-45",
+   "module": "Cairn.Problems.Green45",
+   "name": "Cairn.Problems.green_45"
+  },
+  {
+   "ref": "P-green-5",
+   "module": "Cairn.Problems.Green5",
+   "name": "Cairn.Problems.green_5"
+  },
+  {
+   "ref": "P-green-50",
+   "module": "Cairn.Problems.Green50",
+   "name": "Cairn.Problems.green_50"
+  },
+  {
+   "ref": "P-green-52",
+   "module": "Cairn.Problems.Green52",
+   "name": "Cairn.Problems.green_52"
+  },
+  {
+   "ref": "P-green-53",
+   "module": "Cairn.Problems.Green53",
+   "name": "Cairn.Problems.green_53"
+  },
+  {
+   "ref": "P-green-58",
+   "module": "Cairn.Problems.Green58",
+   "name": "Cairn.Problems.green_58"
+  },
+  {
+   "ref": "P-green-60",
+   "module": "Cairn.Problems.Green60",
+   "name": "Cairn.Problems.green_60"
+  },
+  {
+   "ref": "P-green-61",
+   "module": "Cairn.Problems.Green61",
+   "name": "Cairn.Problems.green_61"
+  },
+  {
+   "ref": "P-green-62",
+   "module": "Cairn.Problems.Green62",
+   "name": "Cairn.Problems.green_62"
+  },
+  {
+   "ref": "P-green-64",
+   "module": "Cairn.Problems.Green64",
+   "name": "Cairn.Problems.green_64"
+  },
+  {
+   "ref": "P-green-65",
+   "module": "Cairn.Problems.Green65",
+   "name": "Cairn.Problems.green_65"
+  },
+  {
+   "ref": "P-green-66",
+   "module": "Cairn.Problems.Green66",
+   "name": "Cairn.Problems.green_66"
+  },
+  {
+   "ref": "P-green-68",
+   "module": "Cairn.Problems.Green68",
+   "name": "Cairn.Problems.green_68"
+  },
+  {
+   "ref": "P-green-70",
+   "module": "Cairn.Problems.Green70",
+   "name": "Cairn.Problems.green_70"
+  },
+  {
+   "ref": "P-green-75",
+   "module": "Cairn.Problems.Green75",
+   "name": "Cairn.Problems.green_75"
+  },
+  {
+   "ref": "P-green-76",
+   "module": "Cairn.Problems.Green76",
+   "name": "Cairn.Problems.green_76"
+  },
+  {
+   "ref": "P-green-77",
+   "module": "Cairn.Problems.Green77",
+   "name": "Cairn.Problems.green_77"
+  },
+  {
+   "ref": "P-green-82",
+   "module": "Cairn.Problems.Green82",
+   "name": "Cairn.Problems.green_82"
+  },
+  {
+   "ref": "P-green-85",
+   "module": "Cairn.Problems.Green85",
+   "name": "Cairn.Problems.green_85"
+  },
+  {
+   "ref": "P-green-88",
+   "module": "Cairn.Problems.Green88",
+   "name": "Cairn.Problems.green_88"
+  },
+  {
+   "ref": "P-green-93",
+   "module": "Cairn.Problems.Green93",
+   "name": "Cairn.Problems.green_93"
+  },
+  {
+   "ref": "P-green-94",
+   "module": "Cairn.Problems.Green94",
+   "name": "Cairn.Problems.green_94"
+  },
+  {
+   "ref": "P-green-97",
+   "module": "Cairn.Problems.Green97",
+   "name": "Cairn.Problems.green_97"
+  },
+  {
+   "ref": "P-gyarfas-sumner-conjecture",
+   "module": "Cairn.Problems.GyarfasSumnerConjecture",
+   "name": "Cairn.Problems.gyarfas_sumner_conjecture"
+  },
+  {
+   "ref": "P-idoneal-completeness",
+   "module": "Cairn.Problems.IdonealCompleteness",
+   "name": "Cairn.Problems.idoneal_completeness"
+  },
+  {
+   "ref": "P-invariant-subspace-problem",
+   "module": "Cairn.Problems.InvariantSubspaceProblem",
+   "name": "Cairn.Problems.invariant_subspace_problem"
+  },
+  {
+   "ref": "P-inverse-galois-problem",
+   "module": "Cairn.Problems.InverseGaloisProblem",
+   "name": "Cairn.Problems.inverse_galois_problem"
+  },
+  {
+   "ref": "P-jacobson",
+   "module": "Cairn.Problems.Jacobson",
+   "name": "Cairn.Problems.jacobson"
+  },
+  {
+   "ref": "P-juggler-conjecture",
+   "module": "Cairn.Problems.JugglerConjecture",
+   "name": "Cairn.Problems.juggler_conjecture"
+  },
+  {
+   "ref": "P-kaplansky",
+   "module": "Cairn.Problems.Kaplansky",
+   "name": "Cairn.Problems.kaplansky"
+  },
+  {
+   "ref": "P-koethe",
+   "module": "Cairn.Problems.Koethe",
+   "name": "Cairn.Problems.koethe"
+  },
+  {
+   "ref": "P-kourovka-1-35c",
+   "module": "Cairn.Problems.Kourovka135c",
+   "name": "Cairn.Problems.kourovka_1_35c"
+  },
+  {
+   "ref": "P-kourovka-1-40",
+   "module": "Cairn.Problems.Kourovka140",
+   "name": "Cairn.Problems.kourovka_1_40"
+  },
+  {
+   "ref": "P-kourovka-1-74",
+   "module": "Cairn.Problems.Kourovka174",
+   "name": "Cairn.Problems.kourovka_1_74"
+  },
+  {
+   "ref": "P-kourovka-19-25",
+   "module": "Cairn.Problems.Kourovka1925",
+   "name": "Cairn.Problems.kourovka_19_25"
+  },
+  {
+   "ref": "P-kourovka-20-76",
+   "module": "Cairn.Problems.Kourovka2076",
+   "name": "Cairn.Problems.kourovka_20_76"
+  },
+  {
+   "ref": "P-kourovka-8-8",
+   "module": "Cairn.Problems.Kourovka88",
+   "name": "Cairn.Problems.kourovka_8_8"
+  },
+  {
+   "ref": "P-kummer-vandiver",
+   "module": "Cairn.Problems.KummerVandiver",
+   "name": "Cairn.Problems.kummer_vandiver"
+  },
+  {
+   "ref": "P-lander-parkin-and-selfridge-conjecture",
+   "module": "Cairn.Problems.LanderParkinAndSelfridgeConjecture",
+   "name": "Cairn.Problems.lander_parkin_and_selfridge_conjecture"
+  },
+  {
+   "ref": "P-legendre-conjecture",
+   "module": "Cairn.Problems.LegendreConjecture",
+   "name": "Cairn.Problems.legendre_conjecture"
+  },
+  {
+   "ref": "P-legendre-conjecture-formal",
+   "module": "Cairn.Problems.LegendreConjectureFormal",
+   "name": "Cairn.Problems.legendre_conjecture_formal"
+  },
+  {
+   "ref": "P-lehmer-mahler-measure-problem",
+   "module": "Cairn.Problems.LehmerMahlerMeasureProblem",
+   "name": "Cairn.Problems.lehmer_mahler_measure_problem"
+  },
+  {
+   "ref": "P-lehmer-totient",
+   "module": "Cairn.Problems.LehmerTotient",
+   "name": "Cairn.Problems.lehmer_totient"
+  },
+  {
+   "ref": "P-leinster-group",
+   "module": "Cairn.Problems.LeinsterGroup",
+   "name": "Cairn.Problems.leinster_group"
+  },
+  {
+   "ref": "P-linear-arboricity-conjecture",
+   "module": "Cairn.Problems.LinearArboricityConjecture",
+   "name": "Cairn.Problems.linear_arboricity_conjecture"
+  },
+  {
+   "ref": "P-local-uniformization",
+   "module": "Cairn.Problems.LocalUniformization",
+   "name": "Cairn.Problems.local_uniformization"
+  },
+  {
+   "ref": "P-lonely-runner-conjecture",
+   "module": "Cairn.Problems.LonelyRunnerConjecture",
+   "name": "Cairn.Problems.lonely_runner_conjecture"
+  },
+  {
+   "ref": "P-lovasz-conjecture",
+   "module": "Cairn.Problems.LovaszConjecture",
+   "name": "Cairn.Problems.lovasz_conjecture"
+  },
+  {
+   "ref": "P-lovasz-plummer-conjecture",
+   "module": "Cairn.Problems.LovaszPlummerConjecture",
+   "name": "Cairn.Problems.lovasz_plummer_conjecture"
+  },
+  {
+   "ref": "P-mahler32",
+   "module": "Cairn.Problems.Mahler32",
+   "name": "Cairn.Problems.mahler32"
+  },
+  {
+   "ref": "P-mathoverflow-17560",
+   "module": "Cairn.Problems.Mathoverflow17560",
+   "name": "Cairn.Problems.mathoverflow_17560"
+  },
+  {
+   "ref": "P-mathoverflow-21003",
+   "module": "Cairn.Problems.Mathoverflow21003",
+   "name": "Cairn.Problems.mathoverflow_21003"
+  },
+  {
+   "ref": "P-mathoverflow-235893",
+   "module": "Cairn.Problems.Mathoverflow235893",
+   "name": "Cairn.Problems.mathoverflow_235893"
+  },
+  {
+   "ref": "P-mathoverflow-339137",
+   "module": "Cairn.Problems.Mathoverflow339137",
+   "name": "Cairn.Problems.mathoverflow_339137"
+  },
+  {
+   "ref": "P-mathoverflow-434111",
+   "module": "Cairn.Problems.Mathoverflow434111",
+   "name": "Cairn.Problems.mathoverflow_434111"
+  },
+  {
+   "ref": "P-mathoverflow-75792",
+   "module": "Cairn.Problems.Mathoverflow75792",
+   "name": "Cairn.Problems.mathoverflow_75792"
+  },
+  {
+   "ref": "P-mean-value-problem",
+   "module": "Cairn.Problems.MeanValueProblem",
+   "name": "Cairn.Problems.mean_value_problem"
+  },
+  {
+   "ref": "P-meyniel-conjecture",
+   "module": "Cairn.Problems.MeynielConjecture",
+   "name": "Cairn.Problems.meyniel_conjecture"
+  },
+  {
+   "ref": "P-moving-sofa",
+   "module": "Cairn.Problems.MovingSofa",
+   "name": "Cairn.Problems.moving_sofa"
+  },
+  {
+   "ref": "P-normality-of-pi",
+   "module": "Cairn.Problems.NormalityOfPi",
+   "name": "Cairn.Problems.normality_of_pi"
+  },
+  {
+   "ref": "P-odd-perfect-numbers",
+   "module": "Cairn.Problems.OddPerfectNumbers",
+   "name": "Cairn.Problems.odd_perfect_numbers"
+  },
+  {
+   "ref": "P-oeis-100474",
+   "module": "Cairn.Problems.Oeis100474",
+   "name": "Cairn.Problems.oeis_100474"
+  },
+  {
+   "ref": "P-oeis-100475",
+   "module": "Cairn.Problems.Oeis100475",
+   "name": "Cairn.Problems.oeis_100475"
+  },
+  {
+   "ref": "P-oeis-100800",
+   "module": "Cairn.Problems.Oeis100800",
+   "name": "Cairn.Problems.oeis_100800"
+  },
+  {
+   "ref": "P-oeis-101779",
+   "module": "Cairn.Problems.Oeis101779",
+   "name": "Cairn.Problems.oeis_101779"
+  },
+  {
+   "ref": "P-oeis-102847",
+   "module": "Cairn.Problems.Oeis102847",
+   "name": "Cairn.Problems.oeis_102847"
+  },
+  {
+   "ref": "P-oeis-103151",
+   "module": "Cairn.Problems.Oeis103151",
+   "name": "Cairn.Problems.oeis_103151"
+  },
+  {
+   "ref": "P-oeis-103425",
+   "module": "Cairn.Problems.Oeis103425",
+   "name": "Cairn.Problems.oeis_103425"
+  },
+  {
+   "ref": "P-oeis-104320",
+   "module": "Cairn.Problems.Oeis104320",
+   "name": "Cairn.Problems.oeis_104320"
+  },
+  {
+   "ref": "P-oeis-105020",
+   "module": "Cairn.Problems.Oeis105020",
+   "name": "Cairn.Problems.oeis_105020"
+  },
+  {
+   "ref": "P-oeis-105720",
+   "module": "Cairn.Problems.Oeis105720",
+   "name": "Cairn.Problems.oeis_105720"
+  },
+  {
+   "ref": "P-oeis-107247",
+   "module": "Cairn.Problems.Oeis107247",
+   "name": "Cairn.Problems.oeis_107247"
+  },
+  {
+   "ref": "P-oeis-108129",
+   "module": "Cairn.Problems.Oeis108129",
+   "name": "Cairn.Problems.oeis_108129"
+  },
+  {
+   "ref": "P-oeis-108301",
+   "module": "Cairn.Problems.Oeis108301",
+   "name": "Cairn.Problems.oeis_108301"
+  },
+  {
+   "ref": "P-oeis-108569",
+   "module": "Cairn.Problems.Oeis108569",
+   "name": "Cairn.Problems.oeis_108569"
+  },
+  {
+   "ref": "P-oeis-108864",
+   "module": "Cairn.Problems.Oeis108864",
+   "name": "Cairn.Problems.oeis_108864"
+  },
+  {
+   "ref": "P-oeis-108866",
+   "module": "Cairn.Problems.Oeis108866",
+   "name": "Cairn.Problems.oeis_108866"
+  },
+  {
+   "ref": "P-oeis-109227",
+   "module": "Cairn.Problems.Oeis109227",
+   "name": "Cairn.Problems.oeis_109227"
+  },
+  {
+   "ref": "P-oeis-109671",
+   "module": "Cairn.Problems.Oeis109671",
+   "name": "Cairn.Problems.oeis_109671"
+  },
+  {
+   "ref": "P-oeis-109845",
+   "module": "Cairn.Problems.Oeis109845",
+   "name": "Cairn.Problems.oeis_109845"
+  },
+  {
+   "ref": "P-oeis-109905",
+   "module": "Cairn.Problems.Oeis109905",
+   "name": "Cairn.Problems.oeis_109905"
+  },
+  {
+   "ref": "P-oeis-109908",
+   "module": "Cairn.Problems.Oeis109908",
+   "name": "Cairn.Problems.oeis_109908"
+  },
+  {
+   "ref": "P-oeis-109909",
+   "module": "Cairn.Problems.Oeis109909",
+   "name": "Cairn.Problems.oeis_109909"
+  },
+  {
+   "ref": "P-oeis-110475",
+   "module": "Cairn.Problems.Oeis110475",
+   "name": "Cairn.Problems.oeis_110475"
+  },
+  {
+   "ref": "P-oeis-110566",
+   "module": "Cairn.Problems.Oeis110566",
+   "name": "Cairn.Problems.oeis_110566"
+  },
+  {
+   "ref": "P-oeis-110835",
+   "module": "Cairn.Problems.Oeis110835",
+   "name": "Cairn.Problems.oeis_110835"
+  },
+  {
+   "ref": "P-oeis-110854",
+   "module": "Cairn.Problems.Oeis110854",
+   "name": "Cairn.Problems.oeis_110854"
+  },
+  {
+   "ref": "P-oeis-111114",
+   "module": "Cairn.Problems.Oeis111114",
+   "name": "Cairn.Problems.oeis_111114"
+  },
+  {
+   "ref": "P-oeis-111291",
+   "module": "Cairn.Problems.Oeis111291",
+   "name": "Cairn.Problems.oeis_111291"
+  },
+  {
+   "ref": "P-oeis-113010",
+   "module": "Cairn.Problems.Oeis113010",
+   "name": "Cairn.Problems.oeis_113010"
+  },
+  {
+   "ref": "P-oeis-113213",
+   "module": "Cairn.Problems.Oeis113213",
+   "name": "Cairn.Problems.oeis_113213"
+  },
+  {
+   "ref": "P-oeis-113258",
+   "module": "Cairn.Problems.Oeis113258",
+   "name": "Cairn.Problems.oeis_113258"
+  },
+  {
+   "ref": "P-oeis-113271",
+   "module": "Cairn.Problems.Oeis113271",
+   "name": "Cairn.Problems.oeis_113271"
+  },
+  {
+   "ref": "P-oeis-113609",
+   "module": "Cairn.Problems.Oeis113609",
+   "name": "Cairn.Problems.oeis_113609"
+  },
+  {
+   "ref": "P-oeis-114216",
+   "module": "Cairn.Problems.Oeis114216",
+   "name": "Cairn.Problems.oeis_114216"
+  },
+  {
+   "ref": "P-oeis-114362",
+   "module": "Cairn.Problems.Oeis114362",
+   "name": "Cairn.Problems.oeis_114362"
+  },
+  {
+   "ref": "P-oeis-1146",
+   "module": "Cairn.Problems.Oeis1146",
+   "name": "Cairn.Problems.oeis_1146"
+  },
+  {
+   "ref": "P-oeis-115257",
+   "module": "Cairn.Problems.Oeis115257",
+   "name": "Cairn.Problems.oeis_115257"
+  },
+  {
+   "ref": "P-oeis-115366",
+   "module": "Cairn.Problems.Oeis115366",
+   "name": "Cairn.Problems.oeis_115366"
+  },
+  {
+   "ref": "P-oeis-1157",
+   "module": "Cairn.Problems.Oeis1157",
+   "name": "Cairn.Problems.oeis_1157"
+  },
+  {
+   "ref": "P-oeis-116150",
+   "module": "Cairn.Problems.Oeis116150",
+   "name": "Cairn.Problems.oeis_116150"
+  },
+  {
+   "ref": "P-oeis-117027",
+   "module": "Cairn.Problems.Oeis117027",
+   "name": "Cairn.Problems.oeis_117027"
+  },
+  {
+   "ref": "P-oeis-117531",
+   "module": "Cairn.Problems.Oeis117531",
+   "name": "Cairn.Problems.oeis_117531"
+  },
+  {
+   "ref": "P-oeis-117545",
+   "module": "Cairn.Problems.Oeis117545",
+   "name": "Cairn.Problems.oeis_117545"
+  },
+  {
+   "ref": "P-oeis-119563",
+   "module": "Cairn.Problems.Oeis119563",
+   "name": "Cairn.Problems.oeis_119563"
+  },
+  {
+   "ref": "P-oeis-119591",
+   "module": "Cairn.Problems.Oeis119591",
+   "name": "Cairn.Problems.oeis_119591"
+  },
+  {
+   "ref": "P-oeis-130911",
+   "module": "Cairn.Problems.Oeis130911",
+   "name": "Cairn.Problems.oeis_130911"
+  },
+  {
+   "ref": "P-oeis-135508",
+   "module": "Cairn.Problems.Oeis135508",
+   "name": "Cairn.Problems.oeis_135508"
+  },
+  {
+   "ref": "P-oeis-141057",
+   "module": "Cairn.Problems.Oeis141057",
+   "name": "Cairn.Problems.oeis_141057"
+  },
+  {
+   "ref": "P-oeis-145355",
+   "module": "Cairn.Problems.Oeis145355",
+   "name": "Cairn.Problems.oeis_145355"
+  },
+  {
+   "ref": "P-oeis-157237",
+   "module": "Cairn.Problems.Oeis157237",
+   "name": "Cairn.Problems.oeis_157237"
+  },
+  {
+   "ref": "P-oeis-159829",
+   "module": "Cairn.Problems.Oeis159829",
+   "name": "Cairn.Problems.oeis_159829"
+  },
+  {
+   "ref": "P-oeis-1599",
+   "module": "Cairn.Problems.Oeis1599",
+   "name": "Cairn.Problems.oeis_1599"
+  },
+  {
+   "ref": "P-oeis-166944",
+   "module": "Cairn.Problems.Oeis166944",
+   "name": "Cairn.Problems.oeis_166944"
+  },
+  {
+   "ref": "P-oeis-167604",
+   "module": "Cairn.Problems.Oeis167604",
+   "name": "Cairn.Problems.oeis_167604"
+  },
+  {
+   "ref": "P-oeis-17666",
+   "module": "Cairn.Problems.Oeis17666",
+   "name": "Cairn.Problems.oeis_17666"
+  },
+  {
+   "ref": "P-oeis-180017",
+   "module": "Cairn.Problems.Oeis180017",
+   "name": "Cairn.Problems.oeis_180017"
+  },
+  {
+   "ref": "P-oeis-181391",
+   "module": "Cairn.Problems.Oeis181391",
+   "name": "Cairn.Problems.oeis_181391"
+  },
+  {
+   "ref": "P-oeis-185150",
+   "module": "Cairn.Problems.Oeis185150",
+   "name": "Cairn.Problems.oeis_185150"
+  },
+  {
+   "ref": "P-oeis-187759",
+   "module": "Cairn.Problems.Oeis187759",
+   "name": "Cairn.Problems.oeis_187759"
+  },
+  {
+   "ref": "P-oeis-189286",
+   "module": "Cairn.Problems.Oeis189286",
+   "name": "Cairn.Problems.oeis_189286"
+  },
+  {
+   "ref": "P-oeis-195441",
+   "module": "Cairn.Problems.Oeis195441",
+   "name": "Cairn.Problems.oeis_195441"
+  },
+  {
+   "ref": "P-oeis-197630",
+   "module": "Cairn.Problems.Oeis197630",
+   "name": "Cairn.Problems.oeis_197630"
+  },
+  {
+   "ref": "P-oeis-2",
+   "module": "Cairn.Problems.Oeis2",
+   "name": "Cairn.Problems.oeis_2"
+  },
+  {
+   "ref": "P-oeis-212844",
+   "module": "Cairn.Problems.Oeis212844",
+   "name": "Cairn.Problems.oeis_212844"
+  },
+  {
+   "ref": "P-oeis-214497",
+   "module": "Cairn.Problems.Oeis214497",
+   "name": "Cairn.Problems.oeis_214497"
+  },
+  {
+   "ref": "P-oeis-214560",
+   "module": "Cairn.Problems.Oeis214560",
+   "name": "Cairn.Problems.oeis_214560"
+  },
+  {
+   "ref": "P-oeis-216265",
+   "module": "Cairn.Problems.Oeis216265",
+   "name": "Cairn.Problems.oeis_216265"
+  },
+  {
+   "ref": "P-oeis-217317",
+   "module": "Cairn.Problems.Oeis217317",
+   "name": "Cairn.Problems.oeis_217317"
+  },
+  {
+   "ref": "P-oeis-217703",
+   "module": "Cairn.Problems.Oeis217703",
+   "name": "Cairn.Problems.oeis_217703"
+  },
+  {
+   "ref": "P-oeis-223086",
+   "module": "Cairn.Problems.Oeis223086",
+   "name": "Cairn.Problems.oeis_223086"
+  },
+  {
+   "ref": "P-oeis-224",
+   "module": "Cairn.Problems.Oeis224",
+   "name": "Cairn.Problems.oeis_224"
+  },
+  {
+   "ref": "P-oeis-228552",
+   "module": "Cairn.Problems.Oeis228552",
+   "name": "Cairn.Problems.oeis_228552"
+  },
+  {
+   "ref": "P-oeis-228591",
+   "module": "Cairn.Problems.Oeis228591",
+   "name": "Cairn.Problems.oeis_228591"
+  },
+  {
+   "ref": "P-oeis-228623",
+   "module": "Cairn.Problems.Oeis228623",
+   "name": "Cairn.Problems.oeis_228623"
+  },
+  {
+   "ref": "P-oeis-228828",
+   "module": "Cairn.Problems.Oeis228828",
+   "name": "Cairn.Problems.oeis_228828"
+  },
+  {
+   "ref": "P-oeis-230241",
+   "module": "Cairn.Problems.Oeis230241",
+   "name": "Cairn.Problems.oeis_230241"
+  },
+  {
+   "ref": "P-oeis-230718",
+   "module": "Cairn.Problems.Oeis230718",
+   "name": "Cairn.Problems.oeis_230718"
+  },
+  {
+   "ref": "P-oeis-231201",
+   "module": "Cairn.Problems.Oeis231201",
+   "name": "Cairn.Problems.oeis_231201"
+  },
+  {
+   "ref": "P-oeis-231577",
+   "module": "Cairn.Problems.Oeis231577",
+   "name": "Cairn.Problems.oeis_231577"
+  },
+  {
+   "ref": "P-oeis-231830",
+   "module": "Cairn.Problems.Oeis231830",
+   "name": "Cairn.Problems.oeis_231830"
+  },
+  {
+   "ref": "P-oeis-232174",
+   "module": "Cairn.Problems.Oeis232174",
+   "name": "Cairn.Problems.oeis_232174"
+  },
+  {
+   "ref": "P-oeis-234642",
+   "module": "Cairn.Problems.Oeis234642",
+   "name": "Cairn.Problems.oeis_234642"
+  },
+  {
+   "ref": "P-oeis-234809",
+   "module": "Cairn.Problems.Oeis234809",
+   "name": "Cairn.Problems.oeis_234809"
+  },
+  {
+   "ref": "P-oeis-236097",
+   "module": "Cairn.Problems.Oeis236097",
+   "name": "Cairn.Problems.oeis_236097"
+  },
+  {
+   "ref": "P-oeis-236511",
+   "module": "Cairn.Problems.Oeis236511",
+   "name": "Cairn.Problems.oeis_236511"
+  },
+  {
+   "ref": "P-oeis-237413",
+   "module": "Cairn.Problems.Oeis237413",
+   "name": "Cairn.Problems.oeis_237413"
+  },
+  {
+   "ref": "P-oeis-238224",
+   "module": "Cairn.Problems.Oeis238224",
+   "name": "Cairn.Problems.oeis_238224"
+  },
+  {
+   "ref": "P-oeis-239957",
+   "module": "Cairn.Problems.Oeis239957",
+   "name": "Cairn.Problems.oeis_239957"
+  },
+  {
+   "ref": "P-oeis-240088",
+   "module": "Cairn.Problems.Oeis240088",
+   "name": "Cairn.Problems.oeis_240088"
+  },
+  {
+   "ref": "P-oeis-2407",
+   "module": "Cairn.Problems.Oeis2407",
+   "name": "Cairn.Problems.oeis_2407"
+  },
+  {
+   "ref": "P-oeis-241898",
+   "module": "Cairn.Problems.Oeis241898",
+   "name": "Cairn.Problems.oeis_241898"
+  },
+  {
+   "ref": "P-oeis-2426",
+   "module": "Cairn.Problems.Oeis2426",
+   "name": "Cairn.Problems.oeis_2426"
+  },
+  {
+   "ref": "P-oeis-242775",
+   "module": "Cairn.Problems.Oeis242775",
+   "name": "Cairn.Problems.oeis_242775"
+  },
+  {
+   "ref": "P-oeis-243512",
+   "module": "Cairn.Problems.Oeis243512",
+   "name": "Cairn.Problems.oeis_243512"
+  },
+  {
+   "ref": "P-oeis-24356",
+   "module": "Cairn.Problems.Oeis24356",
+   "name": "Cairn.Problems.oeis_24356"
+  },
+  {
+   "ref": "P-oeis-245211",
+   "module": "Cairn.Problems.Oeis245211",
+   "name": "Cairn.Problems.oeis_245211"
+  },
+  {
+   "ref": "P-oeis-245212",
+   "module": "Cairn.Problems.Oeis245212",
+   "name": "Cairn.Problems.oeis_245212"
+  },
+  {
+   "ref": "P-oeis-247824",
+   "module": "Cairn.Problems.Oeis247824",
+   "name": "Cairn.Problems.oeis_247824"
+  },
+  {
+   "ref": "P-oeis-248123",
+   "module": "Cairn.Problems.Oeis248123",
+   "name": "Cairn.Problems.oeis_248123"
+  },
+  {
+   "ref": "P-oeis-249609",
+   "module": "Cairn.Problems.Oeis249609",
+   "name": "Cairn.Problems.oeis_249609"
+  },
+  {
+   "ref": "P-oeis-251758",
+   "module": "Cairn.Problems.Oeis251758",
+   "name": "Cairn.Problems.oeis_251758"
+  },
+  {
+   "ref": "P-oeis-256544",
+   "module": "Cairn.Problems.Oeis256544",
+   "name": "Cairn.Problems.oeis_256544"
+  },
+  {
+   "ref": "P-oeis-260194",
+   "module": "Cairn.Problems.Oeis260194",
+   "name": "Cairn.Problems.oeis_260194"
+  },
+  {
+   "ref": "P-oeis-261307",
+   "module": "Cairn.Problems.Oeis261307",
+   "name": "Cairn.Problems.oeis_261307"
+  },
+  {
+   "ref": "P-oeis-280831",
+   "module": "Cairn.Problems.Oeis280831",
+   "name": "Cairn.Problems.oeis_280831"
+  },
+  {
+   "ref": "P-oeis-280864",
+   "module": "Cairn.Problems.Oeis280864",
+   "name": "Cairn.Problems.oeis_280864"
+  },
+  {
+   "ref": "P-oeis-281976",
+   "module": "Cairn.Problems.Oeis281976",
+   "name": "Cairn.Problems.oeis_281976"
+  },
+  {
+   "ref": "P-oeis-303656",
+   "module": "Cairn.Problems.Oeis303656",
+   "name": "Cairn.Problems.oeis_303656"
+  },
+  {
+   "ref": "P-oeis-308734",
+   "module": "Cairn.Problems.Oeis308734",
+   "name": "Cairn.Problems.oeis_308734"
+  },
+  {
+   "ref": "P-oeis-3161",
+   "module": "Cairn.Problems.Oeis3161",
+   "name": "Cairn.Problems.oeis_3161"
+  },
+  {
+   "ref": "P-oeis-3162",
+   "module": "Cairn.Problems.Oeis3162",
+   "name": "Cairn.Problems.oeis_3162"
+  },
+  {
+   "ref": "P-oeis-331631",
+   "module": "Cairn.Problems.Oeis331631",
+   "name": "Cairn.Problems.oeis_331631"
+  },
+  {
+   "ref": "P-oeis-34694",
+   "module": "Cairn.Problems.Oeis34694",
+   "name": "Cairn.Problems.oeis_34694"
+  },
+  {
+   "ref": "P-oeis-357513",
+   "module": "Cairn.Problems.Oeis357513",
+   "name": "Cairn.Problems.oeis_357513"
+  },
+  {
+   "ref": "P-oeis-37274",
+   "module": "Cairn.Problems.Oeis37274",
+   "name": "Cairn.Problems.oeis_37274"
+  },
+  {
+   "ref": "P-oeis-38107",
+   "module": "Cairn.Problems.Oeis38107",
+   "name": "Cairn.Problems.oeis_38107"
+  },
+  {
+   "ref": "P-oeis-40",
+   "module": "Cairn.Problems.Oeis40",
+   "name": "Cairn.Problems.oeis_40"
+  },
+  {
+   "ref": "P-oeis-401006",
+   "module": "Cairn.Problems.Oeis401006",
+   "name": "Cairn.Problems.oeis_401006"
+  },
+  {
+   "ref": "P-oeis-41",
+   "module": "Cairn.Problems.Oeis41",
+   "name": "Cairn.Problems.oeis_41"
+  },
+  {
+   "ref": "P-oeis-4290",
+   "module": "Cairn.Problems.Oeis4290",
+   "name": "Cairn.Problems.oeis_4290"
+  },
+  {
+   "ref": "P-oeis-46969",
+   "module": "Cairn.Problems.Oeis46969",
+   "name": "Cairn.Problems.oeis_46969"
+  },
+  {
+   "ref": "P-oeis-5132",
+   "module": "Cairn.Problems.Oeis5132",
+   "name": "Cairn.Problems.oeis_5132"
+  },
+  {
+   "ref": "P-oeis-5153",
+   "module": "Cairn.Problems.Oeis5153",
+   "name": "Cairn.Problems.oeis_5153"
+  },
+  {
+   "ref": "P-oeis-51903",
+   "module": "Cairn.Problems.Oeis51903",
+   "name": "Cairn.Problems.oeis_51903"
+  },
+  {
+   "ref": "P-oeis-5258",
+   "module": "Cairn.Problems.Oeis5258",
+   "name": "Cairn.Problems.oeis_5258"
+  },
+  {
+   "ref": "P-oeis-53000",
+   "module": "Cairn.Problems.Oeis53000",
+   "name": "Cairn.Problems.oeis_53000"
+  },
+  {
+   "ref": "P-oeis-53067",
+   "module": "Cairn.Problems.Oeis53067",
+   "name": "Cairn.Problems.oeis_53067"
+  },
+  {
+   "ref": "P-oeis-55487",
+   "module": "Cairn.Problems.Oeis55487",
+   "name": "Cairn.Problems.oeis_55487"
+  },
+  {
+   "ref": "P-oeis-56777",
+   "module": "Cairn.Problems.Oeis56777",
+   "name": "Cairn.Problems.oeis_56777"
+  },
+  {
+   "ref": "P-oeis-60841",
+   "module": "Cairn.Problems.Oeis60841",
+   "name": "Cairn.Problems.oeis_60841"
+  },
+  {
+   "ref": "P-oeis-60957",
+   "module": "Cairn.Problems.Oeis60957",
+   "name": "Cairn.Problems.oeis_60957"
+  },
+  {
+   "ref": "P-oeis-64313",
+   "module": "Cairn.Problems.Oeis64313",
+   "name": "Cairn.Problems.oeis_64313"
+  },
+  {
+   "ref": "P-oeis-67599",
+   "module": "Cairn.Problems.Oeis67599",
+   "name": "Cairn.Problems.oeis_67599"
+  },
+  {
+   "ref": "P-oeis-67720",
+   "module": "Cairn.Problems.Oeis67720",
+   "name": "Cairn.Problems.oeis_67720"
+  },
+  {
+   "ref": "P-oeis-67836",
+   "module": "Cairn.Problems.Oeis67836",
+   "name": "Cairn.Problems.oeis_67836"
+  },
+  {
+   "ref": "P-oeis-69004",
+   "module": "Cairn.Problems.Oeis69004",
+   "name": "Cairn.Problems.oeis_69004"
+  },
+  {
+   "ref": "P-oeis-69922",
+   "module": "Cairn.Problems.Oeis69922",
+   "name": "Cairn.Problems.oeis_69922"
+  },
+  {
+   "ref": "P-oeis-69923",
+   "module": "Cairn.Problems.Oeis69923",
+   "name": "Cairn.Problems.oeis_69923"
+  },
+  {
+   "ref": "P-oeis-7013",
+   "module": "Cairn.Problems.Oeis7013",
+   "name": "Cairn.Problems.oeis_7013"
+  },
+  {
+   "ref": "P-oeis-70518",
+   "module": "Cairn.Problems.Oeis70518",
+   "name": "Cairn.Problems.oeis_70518"
+  },
+  {
+   "ref": "P-oeis-72200",
+   "module": "Cairn.Problems.Oeis72200",
+   "name": "Cairn.Problems.oeis_72200"
+  },
+  {
+   "ref": "P-oeis-7406",
+   "module": "Cairn.Problems.Oeis7406",
+   "name": "Cairn.Problems.oeis_7406"
+  },
+  {
+   "ref": "P-oeis-7468",
+   "module": "Cairn.Problems.Oeis7468",
+   "name": "Cairn.Problems.oeis_7468"
+  },
+  {
+   "ref": "P-oeis-76495",
+   "module": "Cairn.Problems.Oeis76495",
+   "name": "Cairn.Problems.oeis_76495"
+  },
+  {
+   "ref": "P-oeis-77408",
+   "module": "Cairn.Problems.Oeis77408",
+   "name": "Cairn.Problems.oeis_77408"
+  },
+  {
+   "ref": "P-oeis-78680",
+   "module": "Cairn.Problems.Oeis78680",
+   "name": "Cairn.Problems.oeis_78680"
+  },
+  {
+   "ref": "P-oeis-78729",
+   "module": "Cairn.Problems.Oeis78729",
+   "name": "Cairn.Problems.oeis_78729"
+  },
+  {
+   "ref": "P-oeis-80101",
+   "module": "Cairn.Problems.Oeis80101",
+   "name": "Cairn.Problems.oeis_80101"
+  },
+  {
+   "ref": "P-oeis-80326",
+   "module": "Cairn.Problems.Oeis80326",
+   "name": "Cairn.Problems.oeis_80326"
+  },
+  {
+   "ref": "P-oeis-81091",
+   "module": "Cairn.Problems.Oeis81091",
+   "name": "Cairn.Problems.oeis_81091"
+  },
+  {
+   "ref": "P-oeis-83753",
+   "module": "Cairn.Problems.Oeis83753",
+   "name": "Cairn.Problems.oeis_83753"
+  },
+  {
+   "ref": "P-oeis-87207",
+   "module": "Cairn.Problems.Oeis87207",
+   "name": "Cairn.Problems.oeis_87207"
+  },
+  {
+   "ref": "P-oeis-87455",
+   "module": "Cairn.Problems.Oeis87455",
+   "name": "Cairn.Problems.oeis_87455"
+  },
+  {
+   "ref": "P-oeis-87571",
+   "module": "Cairn.Problems.Oeis87571",
+   "name": "Cairn.Problems.oeis_87571"
+  },
+  {
+   "ref": "P-oeis-91591",
+   "module": "Cairn.Problems.Oeis91591",
+   "name": "Cairn.Problems.oeis_91591"
+  },
+  {
+   "ref": "P-oeis-93818",
+   "module": "Cairn.Problems.Oeis93818",
+   "name": "Cairn.Problems.oeis_93818"
+  },
+  {
+   "ref": "P-oeis-945",
+   "module": "Cairn.Problems.Oeis945",
+   "name": "Cairn.Problems.oeis_945"
+  },
+  {
+   "ref": "P-oeis-96535",
+   "module": "Cairn.Problems.Oeis96535",
+   "name": "Cairn.Problems.oeis_96535"
+  },
+  {
+   "ref": "P-paper-approximately-stable-matching",
+   "module": "Cairn.Problems.PaperApproximatelyStableMatching",
+   "name": "Cairn.Problems.paper_approximately_stable_matching"
+  },
+  {
+   "ref": "P-paper-auslander-reiten",
+   "module": "Cairn.Problems.PaperAuslanderReiten",
+   "name": "Cairn.Problems.paper_auslander_reiten"
+  },
+  {
+   "ref": "P-paper-bollobas-eldridge-catlin-conjecture",
+   "module": "Cairn.Problems.PaperBollobasEldridgeCatlinConjecture",
+   "name": "Cairn.Problems.paper_bollobas_eldridge_catlin_conjecture"
+  },
+  {
+   "ref": "P-paper-burning-number-conjecture",
+   "module": "Cairn.Problems.PaperBurningNumberConjecture",
+   "name": "Cairn.Problems.paper_burning_number_conjecture"
+  },
+  {
+   "ref": "P-paper-cardinality-lindelof",
+   "module": "Cairn.Problems.PaperCardinalityLindelof",
+   "name": "Cairn.Problems.paper_cardinality_lindelof"
+  },
+  {
+   "ref": "P-paper-casas-alvero",
+   "module": "Cairn.Problems.PaperCasasAlvero",
+   "name": "Cairn.Problems.paper_casas_alvero"
+  },
+  {
+   "ref": "P-paper-catch-up-conjecture",
+   "module": "Cairn.Problems.PaperCatchUpConjecture",
+   "name": "Cairn.Problems.paper_catch_up_conjecture"
+  },
+  {
+   "ref": "P-paper-chvatal",
+   "module": "Cairn.Problems.PaperChvatal",
+   "name": "Cairn.Problems.paper_chvatal"
+  },
+  {
+   "ref": "P-paper-conjugacy-class-sizes",
+   "module": "Cairn.Problems.PaperConjugacyClassSizes",
+   "name": "Cairn.Problems.paper_conjugacy_class_sizes"
+  },
+  {
+   "ref": "P-paper-dubner",
+   "module": "Cairn.Problems.PaperDubner",
+   "name": "Cairn.Problems.paper_dubner"
+  },
+  {
+   "ref": "P-paper-eisenbud-green-harris",
+   "module": "Cairn.Problems.PaperEisenbudGreenHarris",
+   "name": "Cairn.Problems.paper_eisenbud_green_harris"
+  },
+  {
+   "ref": "P-paper-finite-locally-free-group-scheme-exponent",
+   "module": "Cairn.Problems.PaperFiniteLocallyFreeGroupSchemeExponent",
+   "name": "Cairn.Problems.paper_finite_locally_free_group_scheme_exponent"
+  },
+  {
+   "ref": "P-paper-fusible-number",
+   "module": "Cairn.Problems.PaperFusibleNumber",
+   "name": "Cairn.Problems.paper_fusible_number"
+  },
+  {
+   "ref": "P-paper-hartshorne-conjecture",
+   "module": "Cairn.Problems.PaperHartshorneConjecture",
+   "name": "Cairn.Problems.paper_hartshorne_conjecture"
+  },
+  {
+   "ref": "P-paper-kotzig-conjecture",
+   "module": "Cairn.Problems.PaperKotzigConjecture",
+   "name": "Cairn.Problems.paper_kotzig_conjecture"
+  },
+  {
+   "ref": "P-paper-kurepa",
+   "module": "Cairn.Problems.PaperKurepa",
+   "name": "Cairn.Problems.paper_kurepa"
+  },
+  {
+   "ref": "P-paper-latin-tableau",
+   "module": "Cairn.Problems.PaperLatinTableau",
+   "name": "Cairn.Problems.paper_latin_tableau"
+  },
+  {
+   "ref": "P-paper-lennon-pittel-stable-matchings",
+   "module": "Cairn.Problems.PaperLennonPittelStableMatchings",
+   "name": "Cairn.Problems.paper_lennon_pittel_stable_matchings"
+  },
+  {
+   "ref": "P-paper-manickam-miklos-singhi-conjecture",
+   "module": "Cairn.Problems.PaperManickamMiklosSinghiConjecture",
+   "name": "Cairn.Problems.paper_manickam_miklos_singhi_conjecture"
+  },
+  {
+   "ref": "P-paper-pfister-pythagoras-number",
+   "module": "Cairn.Problems.PaperPfisterPythagorasNumber",
+   "name": "Cairn.Problems.paper_pfister_pythagoras_number"
+  },
+  {
+   "ref": "P-paper-prime-tuples",
+   "module": "Cairn.Problems.PaperPrimeTuples",
+   "name": "Cairn.Problems.paper_prime_tuples"
+  },
+  {
+   "ref": "P-paper-ringel-conjecture",
+   "module": "Cairn.Problems.PaperRingelConjecture",
+   "name": "Cairn.Problems.paper_ringel_conjecture"
+  },
+  {
+   "ref": "P-paper-serre-uniformity",
+   "module": "Cairn.Problems.PaperSerreUniformity",
+   "name": "Cairn.Problems.paper_serre_uniformity"
+  },
+  {
+   "ref": "P-paper-strong-sensitivity-conjecture",
+   "module": "Cairn.Problems.PaperStrongSensitivityConjecture",
+   "name": "Cairn.Problems.paper_strong_sensitivity_conjecture"
+  },
+  {
+   "ref": "P-paper-weak-tiling",
+   "module": "Cairn.Problems.PaperWeakTiling",
+   "name": "Cairn.Problems.paper_weak_tiling"
+  },
+  {
+   "ref": "P-paper-zagier-mzv",
+   "module": "Cairn.Problems.PaperZagierMzv",
+   "name": "Cairn.Problems.paper_zagier_mzv"
+  },
+  {
+   "ref": "P-pebbling-number-conjecture",
+   "module": "Cairn.Problems.PebblingNumberConjecture",
+   "name": "Cairn.Problems.pebbling_number_conjecture"
+  },
+  {
+   "ref": "P-pell",
+   "module": "Cairn.Problems.Pell",
+   "name": "Cairn.Problems.pell"
+  },
+  {
+   "ref": "P-perfect-cuboid",
+   "module": "Cairn.Problems.PerfectCuboid",
+   "name": "Cairn.Problems.perfect_cuboid"
+  },
+  {
+   "ref": "P-petersen-coloring-conjecture",
+   "module": "Cairn.Problems.PetersenColoringConjecture",
+   "name": "Cairn.Problems.petersen_coloring_conjecture"
+  },
+  {
+   "ref": "P-pierce-birkhoff",
+   "module": "Cairn.Problems.PierceBirkhoff",
+   "name": "Cairn.Problems.pierce_birkhoff"
+  },
+  {
+   "ref": "P-pierpont-prime",
+   "module": "Cairn.Problems.PierpontPrime",
+   "name": "Cairn.Problems.pierpont_prime"
+  },
+  {
+   "ref": "P-poly-time-functions",
+   "module": "Cairn.Problems.PolyTimeFunctions",
+   "name": "Cairn.Problems.poly_time_functions"
+  },
+  {
+   "ref": "P-powerful-numbers-density",
+   "module": "Cairn.Problems.PowerfulNumbersDensity",
+   "name": "Cairn.Problems.powerful_numbers_density"
+  },
+  {
+   "ref": "P-prime-triplets",
+   "module": "Cairn.Problems.PrimeTriplets",
+   "name": "Cairn.Problems.prime_triplets"
+  },
+  {
+   "ref": "P-primes-and-perfect-squares",
+   "module": "Cairn.Problems.PrimesAndPerfectSquares",
+   "name": "Cairn.Problems.primes_and_perfect_squares"
+  },
+  {
+   "ref": "P-quasiperfect-numbers",
+   "module": "Cairn.Problems.QuasiperfectNumbers",
+   "name": "Cairn.Problems.quasiperfect_numbers"
+  },
+  {
+   "ref": "P-ramanujan-tau",
+   "module": "Cairn.Problems.RamanujanTau",
+   "name": "Cairn.Problems.ramanujan_tau"
+  },
+  {
+   "ref": "P-rational-distance-problem",
+   "module": "Cairn.Problems.RationalDistanceProblem",
+   "name": "Cairn.Problems.rational_distance_problem"
+  },
+  {
+   "ref": "P-regular-primes",
+   "module": "Cairn.Problems.RegularPrimes",
+   "name": "Cairn.Problems.regular_primes"
+  },
+  {
+   "ref": "P-repunit-prime",
+   "module": "Cairn.Problems.RepunitPrime",
+   "name": "Cairn.Problems.repunit_prime"
+  },
+  {
+   "ref": "P-resolution-of-singularities",
+   "module": "Cairn.Problems.ResolutionOfSingularities",
+   "name": "Cairn.Problems.resolution_of_singularities"
+  },
+  {
+   "ref": "P-riemann-hypothesis",
+   "module": "Cairn.Problems.RiemannHypothesis",
+   "name": "Cairn.Problems.riemann_hypothesis"
+  },
+  {
+   "ref": "P-schanuel",
+   "module": "Cairn.Problems.Schanuel",
+   "name": "Cairn.Problems.schanuel"
+  },
+  {
+   "ref": "P-schinzel",
+   "module": "Cairn.Problems.Schinzel",
+   "name": "Cairn.Problems.schinzel"
+  },
+  {
+   "ref": "P-scholz-conjecture",
+   "module": "Cairn.Problems.ScholzConjecture",
+   "name": "Cairn.Problems.scholz_conjecture"
+  },
+  {
+   "ref": "P-singmaster",
+   "module": "Cairn.Problems.Singmaster",
+   "name": "Cairn.Problems.singmaster"
+  },
+  {
+   "ref": "P-small-cohen-macaulay-modules",
+   "module": "Cairn.Problems.SmallCohenMacaulayModules",
+   "name": "Cairn.Problems.small_cohen_macaulay_modules"
+  },
+  {
+   "ref": "P-smarandache-wellin-prime",
+   "module": "Cairn.Problems.SmarandacheWellinPrime",
+   "name": "Cairn.Problems.smarandache_wellin_prime"
+  },
+  {
+   "ref": "P-sparse-ruler",
+   "module": "Cairn.Problems.SparseRuler",
+   "name": "Cairn.Problems.sparse_ruler"
+  },
+  {
+   "ref": "P-steiner-system",
+   "module": "Cairn.Problems.SteinerSystem",
+   "name": "Cairn.Problems.steiner_system"
+  },
+  {
+   "ref": "P-sum-of-three-cubes",
+   "module": "Cairn.Problems.SumOfThreeCubes",
+   "name": "Cairn.Problems.sum_of_three_cubes"
+  },
+  {
+   "ref": "P-sumner-universal-tournament-conjecture",
+   "module": "Cairn.Problems.SumnerUniversalTournamentConjecture",
+   "name": "Cairn.Problems.sumner_universal_tournament_conjecture"
+  },
+  {
+   "ref": "P-sunflower-conjecture",
+   "module": "Cairn.Problems.SunflowerConjecture",
+   "name": "Cairn.Problems.sunflower_conjecture"
+  },
+  {
+   "ref": "P-superperfectnumbers",
+   "module": "Cairn.Problems.Superperfectnumbers",
+   "name": "Cairn.Problems.superperfectnumbers"
+  },
+  {
+   "ref": "P-surjunctive-group",
+   "module": "Cairn.Problems.SurjunctiveGroup",
+   "name": "Cairn.Problems.surjunctive_group"
+  },
+  {
+   "ref": "P-symbol-length-milnor-k-theory",
+   "module": "Cairn.Problems.SymbolLengthMilnorKTheory",
+   "name": "Cairn.Problems.symbol_length_milnor_k_theory"
+  },
+  {
+   "ref": "P-tarski-exponential-function-problem",
+   "module": "Cairn.Problems.TarskiExponentialFunctionProblem",
+   "name": "Cairn.Problems.tarski_exponential_function_problem"
+  },
+  {
+   "ref": "P-toronto",
+   "module": "Cairn.Problems.Toronto",
+   "name": "Cairn.Problems.toronto"
+  },
+  {
+   "ref": "P-total-coloring-conjecture",
+   "module": "Cairn.Problems.TotalColoringConjecture",
+   "name": "Cairn.Problems.total_coloring_conjecture"
+  },
+  {
+   "ref": "P-tuza-conjecture",
+   "module": "Cairn.Problems.TuzaConjecture",
+   "name": "Cairn.Problems.tuza_conjecture"
+  },
+  {
+   "ref": "P-twin-prime-conjecture",
+   "module": "Cairn.Problems.TwinPrimeConjecture",
+   "name": "Cairn.Problems.twin_prime_conjecture"
+  },
+  {
+   "ref": "P-twin-primes",
+   "module": "Cairn.Problems.TwinPrimes",
+   "name": "Cairn.Problems.twin_primes"
+  },
+  {
+   "ref": "P-union-closed-sets-conjecture",
+   "module": "Cairn.Problems.UnionClosedSetsConjecture",
+   "name": "Cairn.Problems.union_closed_sets_conjecture"
+  },
+  {
+   "ref": "P-vaught-conjecture",
+   "module": "Cairn.Problems.VaughtConjecture",
+   "name": "Cairn.Problems.vaught_conjecture"
+  },
+  {
+   "ref": "P-vc-dim-convex",
+   "module": "Cairn.Problems.VcDimConvex",
+   "name": "Cairn.Problems.vc_dim_convex"
+  },
+  {
+   "ref": "P-vizing-conjecture",
+   "module": "Cairn.Problems.VizingConjecture",
+   "name": "Cairn.Problems.vizing_conjecture"
+  },
+  {
+   "ref": "P-wall-graph-conjecture100",
+   "module": "Cairn.Problems.WallGraphConjecture100",
+   "name": "Cairn.Problems.wall_graph_conjecture100"
+  },
+  {
+   "ref": "P-wall-graph-conjecture133",
+   "module": "Cairn.Problems.WallGraphConjecture133",
+   "name": "Cairn.Problems.wall_graph_conjecture133"
+  },
+  {
+   "ref": "P-wall-graph-conjecture189",
+   "module": "Cairn.Problems.WallGraphConjecture189",
+   "name": "Cairn.Problems.wall_graph_conjecture189"
+  },
+  {
+   "ref": "P-wall-graph-conjecture19",
+   "module": "Cairn.Problems.WallGraphConjecture19",
+   "name": "Cairn.Problems.wall_graph_conjecture19"
+  },
+  {
+   "ref": "P-wall-graph-conjecture198a",
+   "module": "Cairn.Problems.WallGraphConjecture198a",
+   "name": "Cairn.Problems.wall_graph_conjecture198a"
+  },
+  {
+   "ref": "P-wall-graph-conjecture199",
+   "module": "Cairn.Problems.WallGraphConjecture199",
+   "name": "Cairn.Problems.wall_graph_conjecture199"
+  },
+  {
+   "ref": "P-wall-graph-conjecture40",
+   "module": "Cairn.Problems.WallGraphConjecture40",
+   "name": "Cairn.Problems.wall_graph_conjecture40"
+  },
+  {
+   "ref": "P-wall-graph-conjecture61",
+   "module": "Cairn.Problems.WallGraphConjecture61",
+   "name": "Cairn.Problems.wall_graph_conjecture61"
+  },
+  {
+   "ref": "P-wall-graph-conjecture72",
+   "module": "Cairn.Problems.WallGraphConjecture72",
+   "name": "Cairn.Problems.wall_graph_conjecture72"
+  },
+  {
+   "ref": "P-wall-graph-conjecture84",
+   "module": "Cairn.Problems.WallGraphConjecture84",
+   "name": "Cairn.Problems.wall_graph_conjecture84"
+  },
+  {
+   "ref": "P-wall-graph-conjecture96",
+   "module": "Cairn.Problems.WallGraphConjecture96",
+   "name": "Cairn.Problems.wall_graph_conjecture96"
+  },
+  {
+   "ref": "P-wilson-prime",
+   "module": "Cairn.Problems.WilsonPrime",
+   "name": "Cairn.Problems.wilson_prime"
+  },
+  {
+   "ref": "P-wolstenholme-prime",
+   "module": "Cairn.Problems.WolstenholmePrime",
+   "name": "Cairn.Problems.wolstenholme_prime"
+  },
+  {
+   "ref": "P-woodal-primes",
+   "module": "Cairn.Problems.WoodalPrimes",
+   "name": "Cairn.Problems.woodal_primes"
+  }
+ ],
+ "claims": [
+  {
+   "ref": "C-34",
+   "module": "Cairn.Claims.C34",
+   "theorem": "Cairn.C34.main",
+   "sha256": "9acfa961070a49fea46740714eb637cf08b421c7606d61baa593d90e9d16a90d",
+   "builds": null
+  },
+  {
+   "ref": "C-61",
+   "module": "Cairn.Claims.C61",
+   "theorem": "Cairn.C61.main",
+   "sha256": "3296bff3f102fc780d5f15f99548f30012fd68bb1efe7d636e8830e7b86b18e5",
+   "builds": null
+  },
+  {
+   "ref": "C-64",
+   "module": null,
+   "theorem": null,
+   "sha256": "9c4b254e948e2a1ced383ce849d612741f8eb61c5dd31e31606c67e776d1bf80",
+   "leftOut": "0 declarations of main"
+  }
+ ]
+}

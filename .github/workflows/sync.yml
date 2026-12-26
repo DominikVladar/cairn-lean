@@ -1,0 +1,68 @@
+name: Sync
+
+# Takes over newly proved claims and new problem statements from the public data of Cairn Commons.
+#   build  — read-only: generates the package and compiles the claim modules (contributors' code runs here)
+#   commit — may write: generates the same files again, runs no Lean code, commits
+on:
+  schedule:
+    - cron: "40 5 * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency: { group: sync, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    permissions: { contents: read }
+    outputs:
+      changed: ${{ steps.sync.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: node --test scripts/sync.test.mjs
+      - id: sync
+        run: |
+          node scripts/sync.mjs
+          if [ -n "$(git status --porcelain)" ] || [ "${{ github.event_name }}" != "schedule" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.sync.outputs.changed == 'true'
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake update && lake exe cache get
+          scripts/build-claims.sh
+      - if: steps.sync.outputs.changed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: status
+          path: |
+            build-status.json
+            lake-manifest.json
+          retention-days: 5
+  commit:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: status, path: incoming }
+      - name: Take over the build result as plain true/false values only
+        run: |
+          node -e '
+            const fs = require("fs");
+            const s = JSON.parse(fs.readFileSync("incoming/build-status.json", "utf8"));
+            const out = {};
+            for (const [k, v] of Object.entries(s)) if (/^C[1-9]\d{0,6}$/.test(k)) out[k] = v === true;
+            fs.writeFileSync("build-status.json", JSON.stringify(out, null, 1) + "\n");'
+          node scripts/sync.mjs
+          git config user.name "cairn-commons-sync"
+          git config user.email "sync@users.noreply.github.com"
+          git add -A -- Cairn Cairn.lean index.json build-status.json
+          git commit -q -m "Sync $(date -u +%F)" || { echo "nothing new"; exit 0; }
+          git push
