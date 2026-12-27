@@ -4007,21 +4007,42 @@
    "module": "Cairn.Claims.C34",
    "theorem": "Cairn.C34.main",
    "sha256": "9acfa961070a49fea46740714eb637cf08b421c7606d61baa593d90e9d16a90d",
-   "builds": null
+   "builds": true
   },
   {
    "ref": "C-61",
    "module": "Cairn.Claims.C61",
    "theorem": "Cairn.C61.main",
    "sha256": "3296bff3f102fc780d5f15f99548f30012fd68bb1efe7d636e8830e7b86b18e5",
-   "builds": null
+   "builds": true
   },
   {
    "ref": "C-64",
-   "module": null,
-   "theorem": null,
+   "module": "Cairn.Claims.C64",
+   "theorem": "Green28TwoBlock.fair_two_blocks",
    "sha256": "9c4b254e948e2a1ced383ce849d612741f8eb61c5dd31e31606c67e776d1bf80",
-   "leftOut": "0 declarations of main"
+   "builds": true
+  },
+  {
+   "ref": "C-65",
+   "module": "Cairn.Claims.C65",
+   "theorem": "HypercubeTwoBlocks.optimal_face_fraction_tendsto",
+   "sha256": "c836e7d3becc30976341d63664df3ee1b28835d46e3c0b26ad92e171fba955e4",
+   "builds": true
+  },
+  {
+   "ref": "C-66",
+   "module": "Cairn.Claims.C66",
+   "theorem": "ResearchErdos561.sizeRamsey_three_four",
+   "sha256": "7cbfdcf55f8bc8fae5d21d007a092e6c3144cca103dadff69fc1d6f94bb41a79",
+   "builds": true
+  },
+  {
+   "ref": "C-68",
+   "module": "Cairn.Claims.C68",
+   "theorem": "ResearchErdos643.cairn_equality_classification_partial",
+   "sha256": "52aa8d852a938c71af8c318b14d6c0d5833fdf399b425308c44d12b54dd55497",
+   "builds": true
   }
  ]
 }
