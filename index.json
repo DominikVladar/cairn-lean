@@ -4050,6 +4050,13 @@
    "theorem": "Cairn.C203.main",
    "sha256": "ee7f90b2b44e3eb6e4e60f0d9c9e72363f589fb796b3b4c3ee331772e9ae865c",
    "builds": true
+  },
+  {
+   "ref": "C-327",
+   "module": null,
+   "theorem": null,
+   "sha256": "d7f74edc40bedc5f23dbfe5eab28b70437c40869ae44756cc4778d0266b82b69",
+   "leftOut": "no imports"
   }
  ]
 }
